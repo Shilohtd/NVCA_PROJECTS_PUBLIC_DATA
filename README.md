@@ -14,10 +14,17 @@ Each folder holds `manifest.json`, `data/<tab>.json` (what the page reads) and `
 
 ## Updating after a monthly run
 
-1. Download each workbook as .xlsx.
-2. Add any new tab (e.g. `Form D 2026-12`) to `tools/datasets.json`, with its claude.ai link fragment.
-3. `python3 tools/export_workbook.py tools/datasets.json <workbook.xlsx> <folder>` for each workbook.
-4. Commit and push to `main`.
+The monthly runs (RUNBOOK.md in the private monitor repo) write the same rows they add to the Claude Sheets into a
+small .xlsx, one sheet per tab, then:
+
+```
+python3 tools/add_month.py tools/datasets.json member-firm-files rows.xlsx --frag "Form D 2026-12=sht_..." --replace Firms
+python3 tools/repoint_links.py tools/datasets.json one-pagers/2026-12.html
+```
+
+`add_month.py` puts new rows on top (the old rows move down, as in the Sheet), adds new monthly tabs, and replaces
+any tab named in `--replace`. `repoint_links.py` turns every claude.ai Sheet link on a one-pager into a site link and
+fails if one is left. For a full rebuild from downloaded workbooks: `python3 tools/export_workbook.py tools/datasets.json <workbook.xlsx> <folder>`.
 
 ## Links
 

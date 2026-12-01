@@ -8,7 +8,8 @@
    "rows": 559,
    "firm": "Firm",
    "monthly": false,
-   "card": "Firm"
+   "card": "Firm",
+   "month": null
   },
   {
    "name": "News",
@@ -16,7 +17,8 @@
    "rows": 7,
    "firm": "Firm",
    "monthly": true,
-   "card": "News"
+   "card": "News",
+   "month": null
   },
   {
    "name": "Team",
@@ -24,7 +26,8 @@
    "rows": 4,
    "firm": "Firm",
    "monthly": true,
-   "card": "Team changes"
+   "card": "Team changes",
+   "month": null
   },
   {
    "name": "Funds",
@@ -32,7 +35,8 @@
    "rows": 83,
    "firm": "Firm",
    "monthly": true,
-   "card": "Fund filings"
+   "card": "Fund filings",
+   "month": null
   },
   {
    "name": "Form D 2026-11",
@@ -40,7 +44,8 @@
    "rows": 2234,
    "firm": "Firm",
    "monthly": false,
-   "card": "Form D detail"
+   "card": "Form D detail",
+   "month": "2026-11"
   },
   {
    "name": "Lobbying",
@@ -48,7 +53,8 @@
    "rows": 31,
    "firm": "Firm",
    "monthly": true,
-   "card": "Lobbying shops"
+   "card": "Lobbying shops",
+   "month": null
   },
   {
    "name": "Lobbyists 2026-11",
@@ -56,7 +62,8 @@
    "rows": 72,
    "firm": "Firm",
    "monthly": false,
-   "card": "Named lobbyists, latest reports"
+   "card": "Named lobbyists, latest reports",
+   "month": "2026-11"
   },
   {
    "name": "Lobbying issues 2026-11",
@@ -64,7 +71,8 @@
    "rows": 45,
    "firm": "Firm",
    "monthly": false,
-   "card": "Lobbying issues, latest reports"
+   "card": "Lobbying issues, latest reports",
+   "month": "2026-11"
   },
   {
    "name": "Public filings",
@@ -72,7 +80,8 @@
    "rows": 329,
    "firm": "Firm",
    "monthly": true,
-   "card": "Public filings (13D/13G, Forms 3-5, 13F)"
+   "card": "Public filings (13D/13G, Forms 3-5, 13F)",
+   "month": null
   },
   {
    "name": "Assets",
@@ -80,7 +89,8 @@
    "rows": 572,
    "firm": "Firm",
    "monthly": true,
-   "card": "Adviser assets"
+   "card": "Adviser assets",
+   "month": null
   },
   {
    "name": "ADV firms",
@@ -88,7 +98,8 @@
    "rows": 572,
    "firm": "Firm",
    "monthly": true,
-   "card": "ADV profile"
+   "card": "ADV profile",
+   "month": null
   },
   {
    "name": "ADV funds",
@@ -96,7 +107,8 @@
    "rows": 10162,
    "firm": "Firm",
    "monthly": true,
-   "card": "ADV funds"
+   "card": "ADV funds",
+   "month": null
   },
   {
    "name": "ADV owners",
@@ -104,9 +116,9 @@
    "rows": 2188,
    "firm": "Firm",
    "monthly": true,
-   "card": "ADV owners and control persons"
+   "card": "ADV owners and control persons",
+   "month": null
   }
  ],
- "firm_view": true,
- "updated": null
+ "firm_view": true
 }

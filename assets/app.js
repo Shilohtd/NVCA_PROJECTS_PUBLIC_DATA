@@ -121,7 +121,15 @@
     main.innerHTML = picker + `<p class="loading">Loading…</p>`;
     const set = new Set(names);
     let html = `<h2 class="firmname">${esc(names.join(" and "))}</h2>`;
+    // A dated tab (Form D 2026-11, Lobbyists 2026-11...) counts only for its own month: the one for m, else the newest.
+    const picked = [], seen = new Set();
     for (const t of M.tabs.filter(t => t.card)) {
+      if (!t.month) { picked.push(t); continue; }
+      if (seen.has(t.card)) continue;
+      const same = M.tabs.filter(x => x.card === t.card && x.month);
+      picked.push(same.find(x => x.month === p.m) || same[0]); seen.add(t.card);
+    }
+    for (const t of picked) {
       const d = await load(t.slug);
       const fi = d.header.indexOf(t.firm), mi = d.header.indexOf("Month");
       let rows = d.rows.filter(r => set.has(txt(r[fi + 1])));

@@ -8,7 +8,8 @@
    "rows": 100,
    "firm": "Firm",
    "monthly": false,
-   "card": null
+   "card": null,
+   "month": null
   },
   {
    "name": "Top 50 VC FoF",
@@ -16,7 +17,8 @@
    "rows": 50,
    "firm": "Firm",
    "monthly": false,
-   "card": null
+   "card": null,
+   "month": null
   },
   {
    "name": "Top 25 Crossovers",
@@ -24,7 +26,8 @@
    "rows": 25,
    "firm": "Firm",
    "monthly": false,
-   "card": null
+   "card": null,
+   "month": null
   },
   {
    "name": "Changes",
@@ -32,7 +35,8 @@
    "rows": 34,
    "firm": null,
    "monthly": false,
-   "card": null
+   "card": null,
+   "month": null
   },
   {
    "name": "Method & Exclusions",
@@ -40,9 +44,9 @@
    "rows": 48,
    "firm": null,
    "monthly": false,
-   "card": null
+   "card": null,
+   "month": null
   }
  ],
- "firm_view": false,
- "updated": null
+ "firm_view": false
 }
