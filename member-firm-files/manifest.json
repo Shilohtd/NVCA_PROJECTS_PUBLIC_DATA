@@ -1,0 +1,112 @@
+{
+ "title": "NVCA Member Monitor: Firm Files",
+ "subtitle": "Every item behind the monthly NVCA Member Monitor, one row per item, newest month first. Filter by firm or open a firm's full file.",
+ "tabs": [
+  {
+   "name": "Firms",
+   "slug": "firms",
+   "rows": 399,
+   "firm": "Firm",
+   "monthly": false,
+   "card": "Firm"
+  },
+  {
+   "name": "News",
+   "slug": "news",
+   "rows": 7,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "News"
+  },
+  {
+   "name": "Team",
+   "slug": "team",
+   "rows": 16,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "Team changes"
+  },
+  {
+   "name": "Funds",
+   "slug": "funds",
+   "rows": 43,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "Fund filings"
+  },
+  {
+   "name": "Form D 2026-11",
+   "slug": "form-d-2026-11",
+   "rows": 1105,
+   "firm": "Firm",
+   "monthly": false,
+   "card": "Form D detail"
+  },
+  {
+   "name": "Lobbying",
+   "slug": "lobbying",
+   "rows": 79,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "Lobbying shops"
+  },
+  {
+   "name": "Lobbyists 2026-11",
+   "slug": "lobbyists-2026-11",
+   "rows": 234,
+   "firm": "Firm",
+   "monthly": false,
+   "card": "Named lobbyists, latest reports"
+  },
+  {
+   "name": "Lobbying issues 2026-11",
+   "slug": "lobbying-issues-2026-11",
+   "rows": 159,
+   "firm": "Firm",
+   "monthly": false,
+   "card": "Lobbying issues, latest reports"
+  },
+  {
+   "name": "Public filings",
+   "slug": "public-filings",
+   "rows": 81,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "Public filings (13D/13G, Forms 3-5, 13F)"
+  },
+  {
+   "name": "Assets",
+   "slug": "assets",
+   "rows": 267,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "Adviser assets"
+  },
+  {
+   "name": "ADV firms",
+   "slug": "adv-firms",
+   "rows": 267,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "ADV profile"
+  },
+  {
+   "name": "ADV funds",
+   "slug": "adv-funds",
+   "rows": 5302,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "ADV funds"
+  },
+  {
+   "name": "ADV owners",
+   "slug": "adv-owners",
+   "rows": 1277,
+   "firm": "Firm",
+   "monthly": true,
+   "card": "ADV owners and control persons"
+  }
+ ],
+ "firm_view": true,
+ "updated": null
+}

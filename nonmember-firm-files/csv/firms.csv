@@ -1,0 +1,560 @@
+Firm,List,Rank,City,State,Website,SEC fund filings (Form D),SEC adviser record,Funds rows,Team rows,News rows,Lobbying rows,Public filings rows,ADV funds rows,ADV owners rows
+Founders Fund,Top 100,1,San Francisco,CA,https://foundersfund.com,https://www.sec.gov/edgar/search/#/q=%22Founders%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/155462,0,0,0,0,2,47,7
+Thrive Capital,Top 100,2,New York,NY,https://thrivecap.com,https://www.sec.gov/edgar/search/#/q=%22Thrive%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162771,2,0,0,0,1,54,7
+Y Combinator,Top 100,3,Mountain View,CA,https://ycombinator.com,https://www.sec.gov/edgar/search/#/q=%22Y%20Combinator%22&forms=D,https://adviserinfo.sec.gov/firm/summary/171730,0,0,0,2,0,19,3
+Khosla Ventures,Top 100,4,Menlo Park,CA,https://khoslaventures.com,https://www.sec.gov/edgar/search/#/q=%22Khosla%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162910,3,0,0,0,1,31,8
+Ribbit Capital,Top 100,5,Palo Alto,CA,https://ribbitcap.com,https://www.sec.gov/edgar/search/#/q=%22Ribbit%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165308,0,0,0,0,1,67,3
+Greenoaks,Top 100,6,San Francisco,CA,https://greenoaks.com,https://www.sec.gov/edgar/search/#/q=%22Greenoaks%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165941,0,0,1,0,1,57,5
+Altimeter Capital,Top 100,7,Menlo Park,CA,https://altimeter.com,https://www.sec.gov/edgar/search/#/q=%22Altimeter%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160017,2,0,0,0,2,33,6
+RA Capital,Top 100,8,Boston,MA,https://racap.com,https://www.sec.gov/edgar/search/#/q=%22RA%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160174,0,0,0,0,25,6,9
+DFJ Growth,Top 100,9,San Mateo,CA,https://dfjgrowth.com,https://www.sec.gov/edgar/search/#/q=%22DFJ%20Growth%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162463,0,0,0,0,0,21,4
+Spark Capital,Top 100,10,Boston,MA,https://sparkcapital.com,https://www.sec.gov/edgar/search/#/q=%22Spark%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161231,0,0,0,0,0,27,5
+Flagship Pioneering,Top 100,11,Cambridge,MA,https://flagshippioneering.com,https://www.sec.gov/edgar/search/#/q=%22Flagship%20Pioneering%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161864,0,0,0,1,1,29,2
+8VC,Top 100,12,Austin,TX,https://8vc.com,https://www.sec.gov/edgar/search/#/q=%228VC%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283031,3,0,0,0,0,65,4
+FTV Capital,Top 100,13,San Francisco,CA,https://ftvcapital.com,https://www.sec.gov/edgar/search/#/q=%22FTV%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/159568,0,0,0,0,0,18,7
+Greylock Partners,Top 100,14,San Francisco,CA,https://greylock.com,https://www.sec.gov/edgar/search/#/q=%22Greylock%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161537,0,0,0,0,0,13,4
+Addition,Top 100,15,New York,NY,https://addition.com,https://www.sec.gov/edgar/search/#/q=%22Addition%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309075,0,0,0,0,0,10,5
+Troy Capital Partners,Top 100,16,Santa Monica,CA,https://troycapitalpartners.com,https://www.sec.gov/edgar/search/#/q=%22Troy%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/297179,0,0,0,0,0,36,7
+Eclipse,Top 100,17,Palo Alto,CA,https://eclipse.capital,https://www.sec.gov/edgar/search/#/q=%22Eclipse%22&forms=D,https://adviserinfo.sec.gov/firm/summary/255789,0,2,0,1,2,42,2
+Frazier Life Sciences,Top 100,18,Palo Alto,CA,https://frazierls.com,https://www.sec.gov/edgar/search/#/q=%22Frazier%20Life%20Sciences%22&forms=D,https://adviserinfo.sec.gov/firm/summary/317522,0,0,0,0,6,8,11
+HOF Capital,Top 100,19,New York,NY,https://hofcapital.com,https://www.sec.gov/edgar/search/#/q=%22HOF%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/287485,0,0,0,0,0,99,7
+Future Ventures,Top 100,20,Los Altos,CA,https://future.ventures,https://www.sec.gov/edgar/search/#/q=%22Future%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301700,0,0,0,0,0,16,2
+Quiet Capital,Top 100,21,San Francisco,CA,https://quiet.com,https://www.sec.gov/edgar/search/#/q=%22Quiet%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/287484,2,0,0,0,0,62,6
+Goodwater Capital,Top 100,22,Burlingame,CA,https://goodwatercap.com,https://www.sec.gov/edgar/search/#/q=%22Goodwater%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/172576,0,0,0,0,0,29,2
+FirstMark Capital,Top 100,23,New York,NY,https://firstmark.com,https://www.sec.gov/edgar/search/#/q=%22FirstMark%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162883,0,0,0,0,0,20,5
+SignalFire,Top 100,24,San Francisco,CA,https://signalfire.com,https://www.sec.gov/edgar/search/#/q=%22SignalFire%22&forms=D,https://adviserinfo.sec.gov/firm/summary/194512,0,0,0,0,0,52,3
+Madrona Venture Group,Top 100,25,Seattle,WA,https://madrona.com,https://www.sec.gov/edgar/search/#/q=%22Madrona%20Venture%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160390,0,0,0,0,0,24,9
+Human Capital,Top 100,26,San Francisco,CA,https://human.capital,https://www.sec.gov/edgar/search/#/q=%22Human%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/296844,0,0,0,0,0,40,7
+Lowercarbon Capital,Top 100,27,Los Angeles,CA,https://lowercarbon.com,https://www.sec.gov/edgar/search/#/q=%22Lowercarbon%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/341793,0,0,0,0,0,28,3
+Valar Ventures,Top 100,28,New York,NY,https://valar.com,https://www.sec.gov/edgar/search/#/q=%22Valar%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162251,0,0,0,0,0,27,11
+Zeev Ventures,Top 100,29,Palo Alto,CA,https://zeevventures.com,https://www.sec.gov/edgar/search/#/q=%22Zeev%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301210,0,0,0,0,1,13,1
+Caffeinated Capital,Top 100,30,Aspen,CO,https://caffeinated.com,https://www.sec.gov/edgar/search/#/q=%22Caffeinated%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165964,0,0,0,0,0,52,1
+Avenir Growth,Top 100,31,New York,NY,https://avenirgrowth.com,https://www.sec.gov/edgar/search/#/q=%22Avenir%20Growth%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288045,0,0,0,0,0,40,2
+Left Lane Capital,Top 100,32,Brooklyn,NY,https://leftlane.com,https://www.sec.gov/edgar/search/#/q=%22Left%20Lane%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309286,0,0,0,0,0,16,4
+Tribe Capital,Top 100,33,San Mateo,CA,https://tribecap.co,https://www.sec.gov/edgar/search/#/q=%22Tribe%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304697,1,0,0,0,0,81,7
+Sound Ventures,Top 100,34,Santa Monica,CA,https://soundventures.com,https://www.sec.gov/edgar/search/#/q=%22Sound%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283211,0,0,0,0,0,14,5
+Elephant,Top 100,35,Boston,MA,https://elephantvc.com,https://www.sec.gov/edgar/search/#/q=%22Elephant%22&forms=D,https://adviserinfo.sec.gov/firm/summary/282189,0,0,0,0,0,13,3
+Apple Tree Partners,Top 100,36,New York,NY,https://appletreepartners.com,https://www.sec.gov/edgar/search/#/q=%22Apple%20Tree%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163705,0,0,0,0,0,1,1
+Dragonfly,Top 100,37,San Francisco,CA,https://dragonfly.xyz,https://www.sec.gov/edgar/search/#/q=%22Dragonfly%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300750,0,1,0,1,0,7,2
+QED Investors,Top 100,38,Alexandria,VA,https://qedinvestors.com,https://www.sec.gov/edgar/search/#/q=%22QED%20Investors%22&forms=D,https://adviserinfo.sec.gov/firm/summary/284908,0,0,0,0,0,34,3
+The Column Group,Top 100,39,San Francisco,CA,https://thecolumngroup.com,https://www.sec.gov/edgar/search/#/q=%22The%20Column%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161912,0,0,0,0,0,15,4
+Union Square Ventures,Top 100,40,New York,NY,https://usv.com,https://www.sec.gov/edgar/search/#/q=%22Union%20Square%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162375,0,0,0,0,0,26,8
+Foresite Capital,Top 100,41,West Hollywood,CA,https://foresitecapital.com,https://www.sec.gov/edgar/search/#/q=%22Foresite%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162823,0,0,0,0,4,9,4
+Goldcrest Capital,Top 100,42,Dallas,TX,https://goldcrest.co,https://www.sec.gov/edgar/search/#/q=%22Goldcrest%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281506,0,0,0,0,0,23,6
+Green Bay Ventures,Top 100,43,Menlo Park,CA,https://greenbayventures.com,https://www.sec.gov/edgar/search/#/q=%22Green%20Bay%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170205,0,0,0,0,0,15,9
+Primary Ventures,Top 100,44,New York,NY,https://primary.vc,https://www.sec.gov/edgar/search/#/q=%22Primary%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161884,0,0,0,0,0,18,4
+Transformation Capital,Top 100,45,Boston,MA,https://transformcap.com,https://www.sec.gov/edgar/search/#/q=%22Transformation%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/307367,0,0,0,0,0,10,5
+Fifth Wall,Top 100,46,Santa Monica,CA,https://fifthwall.com,https://www.sec.gov/edgar/search/#/q=%22Fifth%20Wall%22&forms=D,https://adviserinfo.sec.gov/firm/summary/284141,0,0,0,0,0,29,8
+BoxGroup,Top 100,47,New York,NY,https://boxgroup.com,https://www.sec.gov/edgar/search/#/q=%22BoxGroup%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306269,0,0,0,0,0,12,2
+Nexus Venture Partners,Top 100,48,Menlo Park,CA,https://nexusvp.com,https://www.sec.gov/edgar/search/#/q=%22Nexus%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/314346,0,0,0,0,0,10,3
+Blockchain Capital,Top 100,49,San Francisco,CA,https://blockchaincapital.com,https://www.sec.gov/edgar/search/#/q=%22Blockchain%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283610,0,0,0,0,0,12,5
+Neo,Top 100,50,San Francisco,CA,https://neo.com,https://www.sec.gov/edgar/search/#/q=%22Neo%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294621,0,0,0,0,0,18,2
+Decheng Capital (DC Global Ventures),Top 100,51,Menlo Park,CA,https://decheng.com,https://www.sec.gov/edgar/search/#/q=%22Decheng%20Capital%20%28DC%20Global%20Ventures%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/293073,0,0,0,0,0,8,3
+Multicoin Capital,Top 100,52,Austin,TX,https://multicoin.capital,https://www.sec.gov/edgar/search/#/q=%22Multicoin%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/297302,0,0,0,2,1,10,5
+Electric Capital,Top 100,53,Palo Alto,CA,https://electriccapital.com,https://www.sec.gov/edgar/search/#/q=%22Electric%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/296943,0,0,0,0,1,29,3
+Bedrock Capital,Top 100,54,Los Angeles,CA,https://bedrock.org,https://www.sec.gov/edgar/search/#/q=%22Bedrock%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/291984,0,0,0,0,0,13,3
+Updata Partners,Top 100,55,"Washington, D.C.",DC,https://updata.com,https://www.sec.gov/edgar/search/#/q=%22Updata%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160994,0,0,0,0,0,10,3
+A.Capital Ventures,Top 100,56,San Francisco,CA,https://acapital.com,https://www.sec.gov/edgar/search/#/q=%22A.Capital%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/171174,0,0,0,0,0,9,2
+PeakSpan Capital,Top 100,57,New York,NY,https://peakspancapital.com,https://www.sec.gov/edgar/search/#/q=%22PeakSpan%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281148,0,0,0,0,0,14,3
+Edison Partners,Top 100,58,Nashville,TN,https://edisonpartners.com,https://www.sec.gov/edgar/search/#/q=%22Edison%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310951,0,0,0,0,0,20,6
+Pegasus Tech Ventures,Top 100,59,San Jose,CA,https://pegasustechventures.com,https://www.sec.gov/edgar/search/#/q=%22Pegasus%20Tech%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/164588,0,0,0,0,0,43,3
+March Capital,Top 100,60,Santa Monica,CA,https://marchcp.com,https://www.sec.gov/edgar/search/#/q=%22March%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/174123,0,0,0,0,0,32,11
+Arthur Ventures,Top 100,61,Minneapolis,MN,https://arthurventures.com,https://www.sec.gov/edgar/search/#/q=%22Arthur%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/326592,0,0,0,0,0,17,5
+World Innovation Lab (WiL),Top 100,62,Palo Alto,CA,https://wilab.com,https://www.sec.gov/edgar/search/#/q=%22World%20Innovation%20Lab%20%28WiL%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170737,0,0,0,0,0,8,2
+Evolution Equity Partners,Top 100,63,New York,NY,https://evolutionequity.com,https://www.sec.gov/edgar/search/#/q=%22Evolution%20Equity%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319748,0,0,0,1,0,5,4
+Logos Capital,Top 100,64,San Francisco,CA,https://logoscapital.com,https://www.sec.gov/edgar/search/#/q=%22Logos%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305162,0,0,0,0,0,5,6
+Liberty City Ventures,Top 100,65,New York,NY,https://libertycityventures.com,https://www.sec.gov/edgar/search/#/q=%22Liberty%20City%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300457,0,0,0,0,0,29,4
+NFX,Top 100,66,San Francisco,CA,https://nfx.com,https://www.sec.gov/edgar/search/#/q=%22NFX%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301829,0,0,0,0,0,12,5
+Deviation Capital,Top 100,67,New York,NY,https://deviation.com,https://www.sec.gov/edgar/search/#/q=%22Deviation%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/343210,0,0,0,0,0,14,8
+RRE Ventures,Top 100,68,New York,NY,https://rre.com,https://www.sec.gov/edgar/search/#/q=%22RRE%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163937,0,0,0,0,0,8,3
+Kairos HQ,Top 100,69,New York,NY,https://kairoshq.com,https://www.sec.gov/edgar/search/#/q=%22Kairos%20HQ%22&forms=D,https://adviserinfo.sec.gov/firm/summary/291857,0,0,0,0,0,16,2
+Carrick Capital Partners,Top 100,70,San Francisco,CA,https://carrickcapitalpartners.com,https://www.sec.gov/edgar/search/#/q=%22Carrick%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165915,0,0,0,0,0,31,3
+Radian Capital,Top 100,71,New York,NY,https://radiancap.com,https://www.sec.gov/edgar/search/#/q=%22Radian%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288340,0,0,0,0,0,7,4
+Base10,Top 100,72,San Francisco,CA,https://base10.vc,https://www.sec.gov/edgar/search/#/q=%22Base10%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288914,0,0,0,0,0,21,2
+Imaginary Ventures,Top 100,73,New York,NY,https://imaginary.co,https://www.sec.gov/edgar/search/#/q=%22Imaginary%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/291337,0,0,0,0,0,16,6
+ParaFi Capital,Top 100,74,New York,NY,https://parafi.com,https://www.sec.gov/edgar/search/#/q=%22ParaFi%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294670,0,0,0,0,1,15,5
+Abstract Ventures,Top 100,75,San Francisco,CA,https://abstract.vc,https://www.sec.gov/edgar/search/#/q=%22Abstract%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285846,0,0,0,0,0,12,2
+venBio Partners,Top 100,76,San Francisco,CA,https://venbio.com,https://www.sec.gov/edgar/search/#/q=%22venBio%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/290045,0,0,0,0,1,5,5
+HealthQuest Capital,Top 100,77,Austin,TX,https://healthquestcapital.com,https://www.sec.gov/edgar/search/#/q=%22HealthQuest%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/296583,0,0,0,0,0,11,5
+Acrew Capital,Top 100,78,San Francisco,CA,https://acrewcapital.com,https://www.sec.gov/edgar/search/#/q=%22Acrew%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/307729,0,0,0,0,0,20,8
+IA Ventures,Top 100,79,New York,NY,https://iaventures.com,https://www.sec.gov/edgar/search/#/q=%22IA%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161772,0,0,0,0,0,8,3
+Boldstart Ventures,Top 100,80,Miami,FL,https://boldstart.vc,https://www.sec.gov/edgar/search/#/q=%22Boldstart%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281533,1,0,0,0,0,21,2
+Geodesic Capital,Top 100,81,Foster City,CA,https://geodesiccap.com,https://www.sec.gov/edgar/search/#/q=%22Geodesic%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/269936,0,0,0,0,0,5,3
+Energize Capital,Top 100,82,Chicago,IL,https://energizecap.com,https://www.sec.gov/edgar/search/#/q=%22Energize%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289047,1,0,0,0,0,26,5
+Obvious Ventures,Top 100,83,San Francisco,CA,https://obvious.com,https://www.sec.gov/edgar/search/#/q=%22Obvious%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/173187,0,0,0,0,0,7,7
+Mithril Capital,Top 100,84,Austin,TX,https://mithril.com,https://www.sec.gov/edgar/search/#/q=%22Mithril%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/164135,0,0,0,0,0,2,5
+GreatPoint Ventures,Top 100,85,San Francisco,CA,https://gpventures.com,https://www.sec.gov/edgar/search/#/q=%22GreatPoint%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/271032,1,0,0,0,0,13,9
+Storm Ventures,Top 100,86,Palo Alto,CA,https://stormventures.com,https://www.sec.gov/edgar/search/#/q=%22Storm%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162545,0,0,0,0,0,10,7
+Engine Ventures,Top 100,87,Cambridge,MA,https://engineventures.com,https://www.sec.gov/edgar/search/#/q=%22Engine%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/327296,0,0,0,0,0,10,5
+Wavecrest Growth Partners,Top 100,88,Boston,MA,https://wavecrestgrowth.com,https://www.sec.gov/edgar/search/#/q=%22Wavecrest%20Growth%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285540,0,0,0,0,0,14,3
+Unusual Ventures,Top 100,89,Menlo Park,CA,https://unusual.vc,https://www.sec.gov/edgar/search/#/q=%22Unusual%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/297551,0,0,0,0,0,6,1
+Collaborative Fund,Top 100,90,New York,NY,https://collabfund.com,https://www.sec.gov/edgar/search/#/q=%22Collaborative%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/167366,0,1,0,0,0,30,4
+CAVU Consumer Partners,Top 100,91,New York,NY,https://cavuconsumer.com,https://www.sec.gov/edgar/search/#/q=%22CAVU%20Consumer%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281535,0,0,0,0,0,16,3
+Slow Ventures,Top 100,92,San Francisco,CA,https://slow.co,https://www.sec.gov/edgar/search/#/q=%22Slow%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/171144,0,0,0,0,0,14,6
+Inspired Capital Partners,Top 100,93,New York,NY,https://inspiredcapital.com,https://www.sec.gov/edgar/search/#/q=%22Inspired%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301426,0,0,0,0,0,15,2
+G2VP,Top 100,94,Portola Valley,CA,https://g2vp.com,https://www.sec.gov/edgar/search/#/q=%22G2VP%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288490,0,0,0,0,0,10,4
+Catalio Capital,Top 100,95,New York,NY,https://catalio.com,https://www.sec.gov/edgar/search/#/q=%22Catalio%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310374,1,0,0,0,1,23,4
+Town Hall Ventures,Top 100,96,New York,NY,https://townhallventures.com,https://www.sec.gov/edgar/search/#/q=%22Town%20Hall%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285924,0,0,0,0,0,4,9
+Kindred Ventures,Top 100,97,San Francisco,CA,https://kindredventures.com,https://www.sec.gov/edgar/search/#/q=%22Kindred%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304948,1,0,0,0,0,22,2
+Cleveland Avenue,Top 100,98,Chicago,IL,https://clevelandavenue.com,https://www.sec.gov/edgar/search/#/q=%22Cleveland%20Avenue%22&forms=D,https://adviserinfo.sec.gov/firm/summary/318250,0,0,0,0,0,7,1
+Anthos Capital,Top 100,99,Santa Monica,CA,https://anthoscapital.com,https://www.sec.gov/edgar/search/#/q=%22Anthos%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165980,0,0,0,0,0,9,8
+Tenaya Capital,Top 100,100,Palo Alto,CA,https://tenayacapital.com,https://www.sec.gov/edgar/search/#/q=%22Tenaya%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162804,0,0,0,0,0,4,6
+Horsley Bridge Partners,FoF,1,San Francisco,CA,https://horsleybridge.com,https://www.sec.gov/edgar/search/#/q=%22Horsley%20Bridge%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/110877,0,0,0,0,0,45,10
+Pinegrove Venture Partners (formerly SVB Capital),FoF,3,Menlo Park,CA,https://pinegrove.vc,https://www.sec.gov/edgar/search/#/q=%22Pinegrove%20Venture%20Partners%20%28formerly%20SVB%20Capital%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/326747,0,0,0,0,0,72,15
+TrueBridge Capital Partners,FoF,4,Chapel Hill,NC,https://truebridgecapital.com,https://www.sec.gov/edgar/search/#/q=%22TrueBridge%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/155425,0,0,0,0,0,102,3
+Industry Ventures,FoF,5,San Francisco,CA,https://industryventures.com,https://www.sec.gov/edgar/search/#/q=%22Industry%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/156213,0,0,0,0,0,39,7
+Commonfund (CF Private Equity),FoF,7,Norwalk,CT,https://www.commonfund.org,https://www.sec.gov/edgar/search/#/q=%22Commonfund%20%28CF%20Private%20Equity%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/110657,0,0,0,0,0,95,15
+Accolade Partners,FoF,8,Washington,DC,https://accoladepartners.com,https://www.sec.gov/edgar/search/#/q=%22Accolade%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160802,0,0,0,0,0,66,3
+HarbourVest Partners,FoF,9,Boston,MA,https://harbourvest.com,https://www.sec.gov/edgar/search/#/q=%22HarbourVest%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/109846,5,0,0,0,1,311,31
+GCM Grosvenor,FoF,10,,,https://gcmgrosvenor.com,https://www.sec.gov/edgar/search/#/q=%22GCM%20Grosvenor%22&forms=D,https://adviserinfo.sec.gov/firm/summary/169155,2,0,0,0,1,418,25
+HighVista,FoF,11,Boston,MA,https://highvistastrategies.com,https://www.sec.gov/edgar/search/#/q=%22HighVista%22&forms=D,https://adviserinfo.sec.gov/firm/summary/139068,2,0,0,0,1,80,14
+Knightsbridge Advisers,FoF,12,Bartlesville,OK,https://knightsbridgeadvisers.com,https://www.sec.gov/edgar/search/#/q=%22Knightsbridge%20Advisers%22&forms=D,https://adviserinfo.sec.gov/firm/summary/111043,0,0,0,0,0,43,5
+Fairview Capital Partners,FoF,14,West Hartford,CT,https://fairviewcapital.com,https://www.sec.gov/edgar/search/#/q=%22Fairview%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161258,0,0,0,0,0,30,20
+Goldman Sachs Asset Management,FoF,18,New York,NY,https://www.petershillpartners.com,https://www.sec.gov/edgar/search/#/q=%22Goldman%20Sachs%20Asset%20Management%22&forms=D,https://adviserinfo.sec.gov/firm/summary/107738,0,0,0,0,5,0,0
+Tiger Iron Capital,FoF,19,Andover,MA,https://tigerironcapital.com,https://www.sec.gov/edgar/search/#/q=%22Tiger%20Iron%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283006,0,0,0,0,0,15,4
+Cendana Capital,FoF,20,San Francisco,CA,https://cendanacapital.com,https://www.sec.gov/edgar/search/#/q=%22Cendana%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165555,1,0,0,0,0,17,4
+50 South Capital (Northern Trust),FoF,22,Chicago,IL,https://50southcapital.com,https://www.sec.gov/edgar/search/#/q=%2250%20South%20Capital%20%28Northern%20Trust%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/174762,0,0,0,0,0,126,7
+Northgate Capital,FoF,23,Danville,CA,https://northgate.com,https://www.sec.gov/edgar/search/#/q=%22Northgate%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/140214,0,0,0,0,0,67,7
+Hamilton Lane,FoF,24,Conshohocken,PA,https://hamiltonlane.com,https://www.sec.gov/edgar/search/#/q=%22Hamilton%20Lane%22&forms=D,https://adviserinfo.sec.gov/firm/summary/107876,0,0,0,0,4,553,11
+Schroders Capital (US),FoF,25,New York,NY,http://www.schroderscapital.com,https://www.sec.gov/edgar/search/#/q=%22Schroders%20Capital%20%28US%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/145194,0,0,0,0,0,67,14
+Sagard Private Equity Solutions (formerly Performance Equity),FoF,26,Greenwich,CT,https://sagard.com,https://www.sec.gov/edgar/search/#/q=%22Sagard%20Private%20Equity%20Solutions%20%28formerly%20Performance%20Equity%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/110207,0,0,1,0,0,27,8
+Neuberger Berman Alternatives,FoF,27,Dallas,TX,,https://www.sec.gov/edgar/search/#/q=%22Neuberger%20Berman%20Alternatives%22&forms=D,https://adviserinfo.sec.gov/firm/summary/149822,0,0,0,0,0,159,4
+Franklin Park,FoF,28,Bala Cynwyd,PA,https://franklinparkllc.com,https://www.sec.gov/edgar/search/#/q=%22Franklin%20Park%22&forms=D,https://adviserinfo.sec.gov/firm/summary/126508,1,0,0,0,0,49,7
+Weathergage Capital,FoF,29,Austin,TX,https://weathergage.com,https://www.sec.gov/edgar/search/#/q=%22Weathergage%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/156612,0,0,0,0,0,8,4
+Moonrise Capital,FoF,30,Vero Beach,FL,https://moonrisecapital.com,https://www.sec.gov/edgar/search/#/q=%22Moonrise%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/286269,0,0,0,0,0,6,3
+Spur Capital Partners,FoF,32,,,https://spurcap.com,https://www.sec.gov/edgar/search/#/q=%22Spur%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/115959,0,0,0,0,0,8,6
+H. Barton Asset Management,FoF,33,San Francisco,CA,https://bartonam.com,https://www.sec.gov/edgar/search/#/q=%22H.%20Barton%20Asset%20Management%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161955,0,0,0,0,0,15,2
+Venture Investment Associates (VIMCO),FoF,34,Peapack,NJ,https://viafunds.com,https://www.sec.gov/edgar/search/#/q=%22Venture%20Investment%20Associates%20%28VIMCO%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160002,0,0,0,0,0,14,4
+Invesco Private Capital,FoF,35,New York,NY,http://www.invesco.com,https://www.sec.gov/edgar/search/#/q=%22Invesco%20Private%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/107584,0,0,0,0,0,4,6
+Point Olema Capital Partners,FoF,36,San Francisco,CA,https://pointolema.com,https://www.sec.gov/edgar/search/#/q=%22Point%20Olema%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304303,1,0,0,0,0,6,4
+Darwin Ventures,FoF,37,Sandpoint,ID,https://darwinvc.com,https://www.sec.gov/edgar/search/#/q=%22Darwin%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/157665,0,0,0,0,0,12,2
+Ahoy Capital,FoF,38,Palo Alto,CA,https://ahoycap.com,https://www.sec.gov/edgar/search/#/q=%22Ahoy%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300100,0,0,0,0,0,10,2
+Union Grove Venture Partners (UGVP),FoF,39,Summit,NJ,https://ugvp.com,https://www.sec.gov/edgar/search/#/q=%22Union%20Grove%20Venture%20Partners%20%28UGVP%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170880,0,0,0,0,0,8,2
+1 Seed Partners,FoF,40,Chicago,IL,https://1seedpartners.com,https://www.sec.gov/edgar/search/#/q=%221%20Seed%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/329288,0,0,0,0,0,13,5
+Stable Asset Management,FoF,41,New York,NY,https://stableam.com,https://www.sec.gov/edgar/search/#/q=%22Stable%20Asset%20Management%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309966,0,0,0,0,0,5,4
+North Sky Capital,FoF,42,Wayzata,MN,https://northskycapital.com,https://www.sec.gov/edgar/search/#/q=%22North%20Sky%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/133959,0,0,0,0,0,15,4
+Next Play Capital,FoF,43,,,https://nextplay.vc,https://www.sec.gov/edgar/search/#/q=%22Next%20Play%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/173787,0,0,0,0,0,31,4
+The Rock Creek Group,FoF,44,Washington,DC,https://therockcreekgroup.com,https://www.sec.gov/edgar/search/#/q=%22The%20Rock%20Creek%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/125409,0,0,0,0,0,12,4
+VCFA Group,FoF,45,New York,NY,https://vcfa.com,https://www.sec.gov/edgar/search/#/q=%22VCFA%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160941,0,0,0,0,0,9,4
+Sun Mountain Capital,FoF,47,Santa Fe,NM,https://sunmountaincapital.com,https://www.sec.gov/edgar/search/#/q=%22Sun%20Mountain%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/151477,0,0,0,0,0,9,2
+Allocate,FoF,48,Palo Alto,CA,https://allocate.co,https://www.sec.gov/edgar/search/#/q=%22Allocate%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316814,0,0,0,0,0,98,5
+Capital Dynamics (US),FoF,49,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Capital%20Dynamics%20%28US%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/130320,0,0,0,0,0,27,13
+Daiwa Capital Management Silicon Valley,FoF,50,Palo Alto,CA,,https://www.sec.gov/edgar/search/#/q=%22Daiwa%20Capital%20Management%20Silicon%20Valley%22&forms=D,https://adviserinfo.sec.gov/firm/summary/307581,0,0,0,0,0,0,5
+BlackRock,Crossover,1,,,,https://www.sec.gov/edgar/search/#/q=%22BlackRock%22&forms=D,,0,0,0,14,39,0,0
+Point72,Crossover,2,Stamford,CT,https://point72.com,https://www.sec.gov/edgar/search/#/q=%22Point72%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283077,0,0,0,0,14,18,10
+Wellington Management,Crossover,3,,,,https://www.sec.gov/edgar/search/#/q=%22Wellington%20Management%22&forms=D,,0,0,0,1,75,0,0
+Coatue Management,Crossover,4,New York,NY,https://coatue.com,https://www.sec.gov/edgar/search/#/q=%22Coatue%20Management%22&forms=D,https://adviserinfo.sec.gov/firm/summary/157910,1,0,0,0,3,148,9
+Tiger Global Management,Crossover,5,New York,NY,https://tigerglobal.com,https://www.sec.gov/edgar/search/#/q=%22Tiger%20Global%20Management%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160318,0,0,0,0,1,38,4
+Viking Global Investors,Crossover,6,Stamford,CT,https://vikingglobal.com,https://www.sec.gov/edgar/search/#/q=%22Viking%20Global%20Investors%22&forms=D,https://adviserinfo.sec.gov/firm/summary/132272,0,0,0,0,6,15,8
+D1 Capital Partners,Crossover,7,New York,NY,https://d1capitalpartners.com,https://www.sec.gov/edgar/search/#/q=%22D1%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/297298,1,0,0,0,4,25,7
+Dragoneer Investment Group,Crossover,8,San Francisco,CA,https://dragoneer.com,https://www.sec.gov/edgar/search/#/q=%22Dragoneer%20Investment%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161443,0,0,0,0,1,39,6
+Alkeon Capital,Crossover,9,New York,NY,https://alkeoncapital.com,https://www.sec.gov/edgar/search/#/q=%22Alkeon%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/118059,1,0,0,0,1,26,4
+Lone Pine Capital,Crossover,10,Greenwich,CT,https://lonepinecapital.com,https://www.sec.gov/edgar/search/#/q=%22Lone%20Pine%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/156602,0,0,0,0,3,14,9
+Durable Capital Partners,Crossover,13,Bethesda,MD,https://durablecap.com,https://www.sec.gov/edgar/search/#/q=%22Durable%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305221,1,0,0,0,5,3,8
+Maverick Capital,Crossover,14,Dallas,TX,https://maverickcap.com,https://www.sec.gov/edgar/search/#/q=%22Maverick%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/108262,0,0,0,0,4,36,9
+Janus Henderson Investors,Crossover,15,,,,https://www.sec.gov/edgar/search/#/q=%22Janus%20Henderson%20Investors%22&forms=D,,0,0,0,0,0,0,0
+Avoro Capital,Crossover,16,New York,NY,https://avorocapital.com,https://www.sec.gov/edgar/search/#/q=%22Avoro%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/154091,0,0,0,0,4,2,4
+Whale Rock Capital,Crossover,17,Boston,MA,https://whalerockcapital.com,https://www.sec.gov/edgar/search/#/q=%22Whale%20Rock%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/140746,0,0,0,0,1,8,6
+Perceptive Advisors,Crossover,18,Laguna Beach,CA,https://perceptivelife.com,https://www.sec.gov/edgar/search/#/q=%22Perceptive%20Advisors%22&forms=D,https://adviserinfo.sec.gov/firm/summary/334414,0,0,0,0,16,19,10
+Atreides Management,Crossover,19,Boston,MA,https://atreidesmgmt.com,https://www.sec.gov/edgar/search/#/q=%22Atreides%20Management%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301152,0,0,0,0,3,29,5
+Franklin Templeton,Crossover,20,,,,https://www.sec.gov/edgar/search/#/q=%22Franklin%20Templeton%22&forms=D,,0,0,0,3,2,0,0
+XN,Crossover,21,New York,NY,https://welcome.xn.com,https://www.sec.gov/edgar/search/#/q=%22XN%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308156,0,0,0,0,0,13,6
+Sands Capital,Crossover,23,Arlington,VA,https://sandscapital.com,https://www.sec.gov/edgar/search/#/q=%22Sands%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/137610,0,0,0,0,2,37,21
+T. Rowe Price,Crossover,24,,,,https://www.sec.gov/edgar/search/#/q=%22T.%20Rowe%20Price%22&forms=D,,0,0,0,1,67,0,0
+Light Street Capital,Crossover,25,Palo Alto,CA,https://lightstreet.com,https://www.sec.gov/edgar/search/#/q=%22Light%20Street%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/155215,5,0,0,0,1,23,5
+Rtp Global,Top 500,101,New York,NY,https://rtp.vc/,https://www.sec.gov/edgar/search/#/q=%22Rtp%20Global%22&forms=D,https://adviserinfo.sec.gov/firm/summary/314073,0,0,0,0,0,3,2
+Alumni Ventures,Top 500,102,Manchester,NH,,https://www.sec.gov/edgar/search/#/q=%22Alumni%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170562,1,0,0,0,0,745,14
+Princeville Capital,Top 500,103,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Princeville%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294039,0,0,0,0,0,15,3
+M13 Ventures,Top 500,104,Los Angeles,CA,https://www.m13.co/,https://www.sec.gov/edgar/search/#/q=%22M13%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301245,1,0,0,0,0,9,3
+Walden International,Top 500,105,San Francisco,CA,http://www.waldenintl.com,https://www.sec.gov/edgar/search/#/q=%22Walden%20International%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163393,0,0,0,0,0,20,1
+Canapi Ventures,Top 500,106,Washington,DC,,https://www.sec.gov/edgar/search/#/q=%22Canapi%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/298958,0,0,0,0,0,4,8
+01 Advisors,Top 500,107,San Francisco,CA,https://01a.com/,https://www.sec.gov/edgar/search/#/q=%2201%20Advisors%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301237,1,0,0,0,0,13,3
+Susa Ventures,Top 500,108,San Francisco,CA,http://www.susaventures.com,https://www.sec.gov/edgar/search/#/q=%22Susa%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/172760,0,0,0,0,0,20,3
+Sante Ventures,Top 500,109,Austin,TX,https://sante.com/,https://www.sec.gov/edgar/search/#/q=%22Sante%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160280,0,0,0,0,0,9,4
+Safar Partners,Top 500,110,Cambridge,MA,https://safar.partners,https://www.sec.gov/edgar/search/#/q=%22Safar%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305059,0,0,0,0,0,6,4
+Factorial Funds,Top 500,111,San Francisco,CA,https://factorialfunds.com/,https://www.sec.gov/edgar/search/#/q=%22Factorial%20Funds%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319107,0,0,0,0,0,25,4
+Rizvi Traverse,Top 500,112,West Palm Beach,FL,http://www.rizvitraverse.com/,https://www.sec.gov/edgar/search/#/q=%22Rizvi%20Traverse%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160733,0,0,0,0,1,38,7
+Draper Associates,Top 500,113,San Mateo,CA,http://www.draper.vc,https://www.sec.gov/edgar/search/#/q=%22Draper%20Associates%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289448,0,0,0,0,0,9,2
+Layer Global,Top 500,114,New York,NY,http://www.layerglobal.com,https://www.sec.gov/edgar/search/#/q=%22Layer%20Global%22&forms=D,https://adviserinfo.sec.gov/firm/summary/343345,0,0,0,0,0,5,4
+Defy,Top 500,115,Woodside,CA,https://defy.vc,https://www.sec.gov/edgar/search/#/q=%22Defy%22&forms=D,https://adviserinfo.sec.gov/firm/summary/290048,0,0,0,0,0,5,2
+A-Star Partners,Top 500,116,San Francisco,CA,https://www.a-star.co/,https://www.sec.gov/edgar/search/#/q=%22A-Star%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316533,0,0,0,0,0,8,3
+South Park Commons,Top 500,117,San Francisco,CA,https://www.southparkcommons.com/,https://www.sec.gov/edgar/search/#/q=%22South%20Park%20Commons%22&forms=D,https://adviserinfo.sec.gov/firm/summary/297292,0,0,0,0,0,9,4
+Nyca,Top 500,118,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Nyca%22&forms=D,https://adviserinfo.sec.gov/firm/summary/172892,0,0,0,0,0,11,4
+Strauss Capital,Top 500,119,New York,NY,http://www.strausscap.com,https://www.sec.gov/edgar/search/#/q=%22Strauss%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/332342,0,0,0,0,0,9,2
+Buckley Ventures,Top 500,120,San Francisco,CA,http://buckleyventures.com,https://www.sec.gov/edgar/search/#/q=%22Buckley%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308885,0,0,0,0,0,16,1
+Telegraph Hill Partners,Top 500,121,San Francisco,CA,http://www.thpartners.net,https://www.sec.gov/edgar/search/#/q=%22Telegraph%20Hill%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160448,0,0,0,0,0,6,4
+Olive Technology Ventures,Top 500,122,Palo Alto,CA,http://www.oliveam.com,https://www.sec.gov/edgar/search/#/q=%22Olive%20Technology%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289384,0,0,0,0,0,31,3
+Innovation Endeavors Iv,Top 500,123,Palo Alto,CA,https://www.innovationendeavors.com/,https://www.sec.gov/edgar/search/#/q=%22Innovation%20Endeavors%20Iv%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312851,0,0,0,0,0,3,4
+Pear Ventures,Top 500,124,Menlo Park,CA,http://pear.vc,https://www.sec.gov/edgar/search/#/q=%22Pear%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170211,0,0,0,0,0,15,2
+Vertica Capital,Top 500,125,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Vertica%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/299690,0,0,0,0,0,8,2
+Run Ventures,Top 500,127,Salt Lake City,UT,https://run.vc,https://www.sec.gov/edgar/search/#/q=%22Run%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/159746,0,0,0,0,0,25,5
+Learn Capital,Top 500,128,Austin,TX,,https://www.sec.gov/edgar/search/#/q=%22Learn%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170595,0,0,0,0,0,54,1
+Bip Capital,Top 500,129,Atlanta,GA,,https://www.sec.gov/edgar/search/#/q=%22Bip%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/292983,0,0,0,0,0,61,4
+Galaxy Ventures (Galaxy Digital),Top 500,130,New York,NY,https://am.galaxy.com,https://www.sec.gov/edgar/search/#/q=%22Galaxy%20Ventures%20%28Galaxy%20Digital%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/293908,0,0,0,0,0,13,7
+Blue Cloud,Top 500,131,New York,NY,https://www.bluecloudventures.com,https://www.sec.gov/edgar/search/#/q=%22Blue%20Cloud%22&forms=D,https://adviserinfo.sec.gov/firm/summary/167512,0,0,0,0,0,10,3
+Dimension,Top 500,132,New York,NY,https://www.dimensioncap.com/,https://www.sec.gov/edgar/search/#/q=%22Dimension%22&forms=D,https://adviserinfo.sec.gov/firm/summary/322490,0,0,0,0,0,2,3
+Sv Health Investors,Top 500,133,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Sv%20Health%20Investors%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160933,0,0,0,0,0,15,9
+Anzu Partners,Top 500,134,Tampa,FL,,https://www.sec.gov/edgar/search/#/q=%22Anzu%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288985,0,0,0,0,0,22,4
+Fpv,Top 500,135,Jackson,WY,,https://www.sec.gov/edgar/search/#/q=%22Fpv%22&forms=D,https://adviserinfo.sec.gov/firm/summary/321785,0,0,0,0,0,4,2
+Quona Capital,Top 500,136,Washington,DC,,https://www.sec.gov/edgar/search/#/q=%22Quona%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/277131,0,0,0,0,0,9,5
+Basis Set Builders,Top 500,137,Menlo Park,CA,,https://www.sec.gov/edgar/search/#/q=%22Basis%20Set%20Builders%22&forms=D,https://adviserinfo.sec.gov/firm/summary/313162,0,0,0,0,0,7,2
+MVM Partners,Top 500,138,Boston,MA,http://www.mvm.com,https://www.sec.gov/edgar/search/#/q=%22MVM%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/159225,0,0,0,0,1,10,5
+Highland Capital Partners,Top 500,139,Cambridge,MA,http://www.hcp.com/,https://www.sec.gov/edgar/search/#/q=%22Highland%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161205,0,0,0,0,0,16,7
+Curie Bio,Top 500,140,Cambridge,MA,,https://www.sec.gov/edgar/search/#/q=%22Curie%20Bio%22&forms=D,https://adviserinfo.sec.gov/firm/summary/323682,0,0,0,2,0,5,3
+New Science Ventures,Top 500,141,Greenwich,CT,http://www.newscienceventures.com/,https://www.sec.gov/edgar/search/#/q=%22New%20Science%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162486,0,0,0,0,0,76,8
+Mercato Partners,Top 500,142,Salt Lake City,UT,http://www.mercatopartners.com,https://www.sec.gov/edgar/search/#/q=%22Mercato%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163142,0,0,0,0,0,3,2
+Amr Action Fund Gp,Top 500,143,Boston,MA,https://amractionfund.com/,https://www.sec.gov/edgar/search/#/q=%22Amr%20Action%20Fund%20Gp%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312684,0,0,0,0,0,2,4
+Group 11,Top 500,144,Beverly Hills,CA,https://group11.vc/,https://www.sec.gov/edgar/search/#/q=%22Group%2011%22&forms=D,https://adviserinfo.sec.gov/firm/summary/299161,0,0,0,0,0,23,1
+Album Ventures,Top 500,145,Lehi,UT,,https://www.sec.gov/edgar/search/#/q=%22Album%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304983,0,0,0,0,0,10,4
+M33 Growth,Top 500,146,Boston,MA,https://www.m33growth.com/,https://www.sec.gov/edgar/search/#/q=%22M33%20Growth%22&forms=D,https://adviserinfo.sec.gov/firm/summary/290447,0,0,0,0,0,4,6
+Sozo Ventures,Top 500,147,Redwood City,CA,http://sozoventures.com/,https://www.sec.gov/edgar/search/#/q=%22Sozo%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288073,0,0,0,0,0,5,5
+Riot Ventures,Top 500,148,Venice,CA,https://riot.vc,https://www.sec.gov/edgar/search/#/q=%22Riot%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288647,0,0,0,0,0,28,3
+Bonfire Ventures,Top 500,149,Los Angeles,CA,,https://www.sec.gov/edgar/search/#/q=%22Bonfire%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289457,0,0,0,0,0,6,5
+Freestyle Capital,Top 500,150,San Rafael,CA,,https://www.sec.gov/edgar/search/#/q=%22Freestyle%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163087,0,0,0,0,0,12,2
+Nava Ventures,Top 500,151,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Nava%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/317758,0,0,0,0,0,7,4
+Halo Experience Company,Top 500,152,Provo,UT,https://hxco.com/,https://www.sec.gov/edgar/search/#/q=%22Halo%20Experience%20Company%22&forms=D,https://adviserinfo.sec.gov/firm/summary/335230,0,0,0,0,0,1,3
+Juxtapose,Top 500,153,New York,NY,http://www.juxtapose.com,https://www.sec.gov/edgar/search/#/q=%22Juxtapose%22&forms=D,https://adviserinfo.sec.gov/firm/summary/322239,0,0,0,0,0,18,6
+Telescope Partners,Top 500,154,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Telescope%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/286637,0,0,0,0,0,13,2
+Aspect,Top 500,155,Palo Alto,CA,https://www.aspectventures.com,https://www.sec.gov/edgar/search/#/q=%22Aspect%22&forms=D,https://adviserinfo.sec.gov/firm/summary/175357,0,0,0,0,1,4,2
+Rpm Ventures Iii,Top 500,156,Ann Arbor,MI,https://www.rpmvc.com,https://www.sec.gov/edgar/search/#/q=%22Rpm%20Ventures%20Iii%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283398,0,0,0,0,0,11,2
+3L Capital,Top 500,157,Los Angeles,CA,https://3lcap.com/,https://www.sec.gov/edgar/search/#/q=%223L%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294003,0,0,0,0,0,10,7
+Sigma Partners,Top 500,158,Campbell,CA,http://www.sigmapartners.com,https://www.sec.gov/edgar/search/#/q=%22Sigma%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160560,0,0,0,0,0,9,9
+Ttv Capital,Top 500,159,Atlanta,GA,http://ttvcapital.com,https://www.sec.gov/edgar/search/#/q=%22Ttv%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162627,0,0,0,0,0,14,3
+Asto Consumer,Top 500,160,Austin,TX,https://www.astoconsumer.com/,https://www.sec.gov/edgar/search/#/q=%22Asto%20Consumer%22&forms=D,https://adviserinfo.sec.gov/firm/summary/325504,0,0,0,0,0,25,2
+Distributed Global Manager,Top 500,161,Austin,TX,,https://www.sec.gov/edgar/search/#/q=%22Distributed%20Global%20Manager%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309673,0,0,0,0,0,12,10
+Construct Capital,Top 500,162,Washington,DC,https://www.constructcap.com/,https://www.sec.gov/edgar/search/#/q=%22Construct%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310594,0,0,0,0,0,8,3
+Commerce Ventures,Top 500,163,San Francisco,CA,http://www.commerce.vc,https://www.sec.gov/edgar/search/#/q=%22Commerce%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/167328,0,0,0,0,0,38,2
+Village Global,Top 500,164,Covina,CA,,https://www.sec.gov/edgar/search/#/q=%22Village%20Global%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289258,0,0,0,0,0,7,4
+Conviction Partners,Top 500,165,San Francisco,CA,https://www.conviction.com/,https://www.sec.gov/edgar/search/#/q=%22Conviction%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/324113,0,0,0,0,0,3,2
+Griffin Gaming Partners,Top 500,166,Santa Monica,CA,https://griffingp.com/,https://www.sec.gov/edgar/search/#/q=%22Griffin%20Gaming%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310340,0,0,0,0,0,13,8
+Dn Capital (Us),Top 500,167,Park City,UT,http://www.dncapital.com,https://www.sec.gov/edgar/search/#/q=%22Dn%20Capital%20%28Us%29%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161513,0,0,0,0,0,11,3
+Blumberg Capital,Top 500,168,Sunny Isles Beach,FL,,https://www.sec.gov/edgar/search/#/q=%22Blumberg%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163230,1,0,0,0,0,9,4
+Digitalis Ventures,Top 500,169,New York,NY,http://www.digitalisventures.com,https://www.sec.gov/edgar/search/#/q=%22Digitalis%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283347,0,0,0,0,0,5,1
+Fintech Collective,Top 500,170,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Fintech%20Collective%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288031,0,0,0,0,0,15,5
+IronArc,Top 500,171,Austin,TX,https://ironarcventures.com,https://www.sec.gov/edgar/search/#/q=%22IronArc%22&forms=D,https://adviserinfo.sec.gov/firm/summary/336462,6,0,0,0,0,23,6
+Javelin Venture,Top 500,172,San Francisco,CA,http://javelinvp.com/,https://www.sec.gov/edgar/search/#/q=%22Javelin%20Venture%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161709,0,0,0,0,0,13,4
+Tcg Labs,Top 500,173,San Francisco,CA,https://www.tcglsoleil.com/,https://www.sec.gov/edgar/search/#/q=%22Tcg%20Labs%22&forms=D,https://adviserinfo.sec.gov/firm/summary/329246,0,0,0,0,0,2,5
+Define Ventures,Top 500,174,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Define%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/299671,0,0,0,0,0,6,1
+Celesta,Top 500,175,San Mateo,CA,https://www.celesta.vc/,https://www.sec.gov/edgar/search/#/q=%22Celesta%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310575,0,0,0,0,0,9,3
+Fifty Years Industries,Top 500,176,San Francisco,CA,https://fiftyyears.com/,https://www.sec.gov/edgar/search/#/q=%22Fifty%20Years%20Industries%22&forms=D,https://adviserinfo.sec.gov/firm/summary/318242,0,0,0,0,0,5,2
+Lightbank,Top 500,177,Chicago,IL,https://www.lightbank.com,https://www.sec.gov/edgar/search/#/q=%22Lightbank%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319430,0,0,0,0,0,8,5
+Vertex Ventures,Top 500,178,Palo Alto,CA,https://www.vvus.com,https://www.sec.gov/edgar/search/#/q=%22Vertex%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/174737,0,0,0,0,0,9,2
+Openview,Top 500,179,Boston,MA,http://www.openviewpartners.com,https://www.sec.gov/edgar/search/#/q=%22Openview%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316766,0,0,0,0,0,9,5
+Pillar Companies,Top 500,180,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Pillar%20Companies%22&forms=D,https://adviserinfo.sec.gov/firm/summary/284053,0,0,0,0,0,21,3
+Amp Foundry Gp,Top 500,181,San Francisco,CA,https://ampfoundry.com,https://www.sec.gov/edgar/search/#/q=%22Amp%20Foundry%20Gp%22&forms=D,https://adviserinfo.sec.gov/firm/summary/341099,0,0,0,0,0,1,3
+Liquid 2 Ventures,Top 500,182,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Liquid%202%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305376,1,0,0,0,0,7,1
+Informed Ventures,Top 500,184,Menlo Park,CA,https://www.informedventures.com,https://www.sec.gov/edgar/search/#/q=%22Informed%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308889,0,0,0,0,0,5,2
+Positive Sum,Top 500,185,Greenwich,CT,,https://www.sec.gov/edgar/search/#/q=%22Positive%20Sum%22&forms=D,https://adviserinfo.sec.gov/firm/summary/324219,0,0,0,0,0,5,4
+Fj Labs,Top 500,186,New York,NY,http://www.fjlabs.com,https://www.sec.gov/edgar/search/#/q=%22Fj%20Labs%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312920,0,0,0,0,0,13,5
+Artis Ventures,Top 500,187,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Artis%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/168686,2,0,0,0,0,14,3
+Neotribe,Top 500,188,Menlo Park,CA,http://www.neotribe.vc,https://www.sec.gov/edgar/search/#/q=%22Neotribe%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288186,0,0,0,0,0,7,2
+Clarus Ventures,Top 500,189,Cambridge,MA,,https://www.sec.gov/edgar/search/#/q=%22Clarus%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160980,0,0,0,0,0,9,4
+Claritas Capital,Top 500,191,Nashville,TN,https://www.claritascapital.com/,https://www.sec.gov/edgar/search/#/q=%22Claritas%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/329689,0,0,0,0,0,108,3
+Uncorrelated,Top 500,192,Las Vegas,NV,https://www.uncorrelated.com/,https://www.sec.gov/edgar/search/#/q=%22Uncorrelated%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305290,0,0,0,0,0,3,2
+Keidan,Top 500,193,New York,NY,https://torchcapital.vc/,https://www.sec.gov/edgar/search/#/q=%22Keidan%22&forms=D,https://adviserinfo.sec.gov/firm/summary/311075,0,0,0,0,0,19,1
+Elsewhere Partners,Top 500,194,Austin,TX,,https://www.sec.gov/edgar/search/#/q=%22Elsewhere%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/293959,0,0,0,0,0,11,4
+Fika,Top 500,195,Culver City,CA,http://www.fika.vc,https://www.sec.gov/edgar/search/#/q=%22Fika%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285567,0,0,0,0,0,6,1
+Corner Capital,Top 500,196,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Corner%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/317086,0,0,0,0,0,32,5
+Castle Island Ventures,Top 500,197,Boston,MA,http://www.castleisland.vc,https://www.sec.gov/edgar/search/#/q=%22Castle%20Island%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/298999,0,0,0,0,0,16,5
+Definition Capital,Top 500,198,New York,NY,https://definitioncap.com/,https://www.sec.gov/edgar/search/#/q=%22Definition%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/321942,1,0,0,0,0,18,4
+Oup,Top 500,199,Bala Cynwyd,PA,https://oup.vc/,https://www.sec.gov/edgar/search/#/q=%22Oup%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312857,0,0,0,0,0,5,5
+Flybridge Capital Partners,Top 500,200,Dedham,MA,,https://www.sec.gov/edgar/search/#/q=%22Flybridge%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161961,1,0,0,0,0,26,4
+CoinFund,Top 500,201,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22CoinFund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312302,0,0,0,0,1,9,4
+Core Venture Capital,Top 500,202,West Hollywood,CA,http://www.corevc.com,https://www.sec.gov/edgar/search/#/q=%22Core%20Venture%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163335,0,0,0,0,0,7,1
+Wndrco Capital,Top 500,203,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Wndrco%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/318443,0,0,0,0,0,8,5
+Factory Hq,Top 500,204,Menlo Park,CA,,https://www.sec.gov/edgar/search/#/q=%22Factory%20Hq%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315993,0,0,0,0,0,3,1
+Fintop,Top 500,205,Nashville,TN,https://www.fintopcapital.com/,https://www.sec.gov/edgar/search/#/q=%22Fintop%22&forms=D,https://adviserinfo.sec.gov/firm/summary/344995,0,0,1,0,0,3,6
+Eniac Ventures,Top 500,206,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Eniac%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/173098,0,0,0,0,0,16,4
+Bullpen,Top 500,207,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Bullpen%22&forms=D,https://adviserinfo.sec.gov/firm/summary/166060,0,0,0,0,0,20,2
+Compound,Top 500,208,New York,NY,http://compound.vc,https://www.sec.gov/edgar/search/#/q=%22Compound%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165300,0,0,0,0,0,15,5
+Afore Capital,Top 500,209,San Francisco,CA,http://www.afore.vc,https://www.sec.gov/edgar/search/#/q=%22Afore%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285601,0,0,0,0,0,17,2
+Coefficient Capital,Top 500,210,New York,NY,http://www.coefficientcap.com,https://www.sec.gov/edgar/search/#/q=%22Coefficient%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/299097,0,0,0,0,0,6,4
+Newpath,Top 500,211,Boston,MA,https://www.newpath.partners/,https://www.sec.gov/edgar/search/#/q=%22Newpath%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300064,0,0,0,0,0,3,2
+Endeavor Catalyst,Top 500,212,New York,NY,http://www.endeavor.org,https://www.sec.gov/edgar/search/#/q=%22Endeavor%20Catalyst%22&forms=D,https://adviserinfo.sec.gov/firm/summary/171738,0,0,0,0,0,7,5
+ClearSky,Top 500,213,West Palm Beach,FL,https://www.clear-sky.com/,https://www.sec.gov/edgar/search/#/q=%22ClearSky%22&forms=D,https://adviserinfo.sec.gov/firm/summary/326951,2,0,0,0,0,5,1
+Abs Cp,Top 500,214,Washington,DC,http://www.abscapital.com,https://www.sec.gov/edgar/search/#/q=%22Abs%20Cp%22&forms=D,https://adviserinfo.sec.gov/firm/summary/313237,0,0,0,0,0,5,6
+Makers Investment Advisor Ii Us,Top 500,215,Woodland Hills,CA,http://www.makersfund.com,https://www.sec.gov/edgar/search/#/q=%22Makers%20Investment%20Advisor%20Ii%20Us%22&forms=D,https://adviserinfo.sec.gov/firm/summary/313324,0,0,0,0,0,9,2
+Theory Ventures,Top 500,216,Portola Valley,CA,https://theory.ventures/,https://www.sec.gov/edgar/search/#/q=%22Theory%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/326119,0,0,0,0,0,2,3
+Acme,Top 500,217,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Acme%22&forms=D,https://adviserinfo.sec.gov/firm/summary/168736,0,0,0,0,0,19,3
+Cervin Ventures,Top 500,218,Palo Alto,CA,https://www.cervin.com,https://www.sec.gov/edgar/search/#/q=%22Cervin%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283170,0,0,0,0,0,14,3
+Rally Ventures,Top 500,219,Minneapolis,MN,http://rallyventures.com,https://www.sec.gov/edgar/search/#/q=%22Rally%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/167687,0,0,0,0,0,18,2
+Blue Delta Capital Partners,Top 500,220,Mclean,VA,http://bluedeltacapitalpartners.com/main/,https://www.sec.gov/edgar/search/#/q=%22Blue%20Delta%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283199,0,0,0,0,0,9,3
+Tola Capital,Top 500,221,Seattle,WA,http://www.tolacapital.com,https://www.sec.gov/edgar/search/#/q=%22Tola%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/173304,0,0,0,0,0,4,1
+Ion Pacific,Top 500,222,Venice,CA,https://ionpacific.com/,https://www.sec.gov/edgar/search/#/q=%22Ion%20Pacific%22&forms=D,https://adviserinfo.sec.gov/firm/summary/328607,0,0,0,0,0,47,3
+Propel Venture Partners,Top 500,223,San Carlos,CA,,https://www.sec.gov/edgar/search/#/q=%22Propel%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283261,0,0,0,0,0,7,3
+Harmony Partners,Top 500,224,New York,NY,https://harmonyvp.com,https://www.sec.gov/edgar/search/#/q=%22Harmony%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/164029,0,0,0,0,0,13,1
+Pruven,Top 500,225,Palo Alto,CA,https://www.pruvencap.com/,https://www.sec.gov/edgar/search/#/q=%22Pruven%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310165,0,0,0,0,0,2,1
+Homebrew Ventures,Top 500,226,Burlingame,CA,,https://www.sec.gov/edgar/search/#/q=%22Homebrew%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/168123,0,0,0,0,0,13,2
+Parkway Founders 2,Top 500,227,New York,NY,https://parkway.vc/,https://www.sec.gov/edgar/search/#/q=%22Parkway%20Founders%202%22&forms=D,https://adviserinfo.sec.gov/firm/summary/320938,0,0,0,0,0,22,3
+Av Capital,Top 500,229,Menlo Park,CA,https://www.airbusventures.vc,https://www.sec.gov/edgar/search/#/q=%22Av%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288140,0,0,0,0,0,3,7
+Next Level Ventures,Top 500,230,Des Moines,IA,http://www.nextlevelvc.com,https://www.sec.gov/edgar/search/#/q=%22Next%20Level%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305666,0,0,0,0,0,5,2
+Cure Ventures,Top 500,231,Boston,MA,https://www.curevc.com/,https://www.sec.gov/edgar/search/#/q=%22Cure%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315287,0,0,0,0,0,2,4
+Nightdragon,Top 500,232,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Nightdragon%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310767,0,0,0,0,0,3,4
+Altman Capital,Top 500,233,San Francisco,CA,https://www.altcap.com/,https://www.sec.gov/edgar/search/#/q=%22Altman%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312632,0,0,0,0,0,5,1
+Nextview Ventures,Top 500,234,Boston,MA,http://nextview.vc,https://www.sec.gov/edgar/search/#/q=%22Nextview%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161199,0,0,0,0,0,17,5
+Muckerlab,Top 500,235,Austin,TX,http://www.muckercapital.com,https://www.sec.gov/edgar/search/#/q=%22Muckerlab%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294882,0,0,0,0,0,18,2
+Atomic,Top 500,236,Miami,FL,https://www.atomic.vc,https://www.sec.gov/edgar/search/#/q=%22Atomic%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308610,0,0,0,0,0,4,4
+Matter Venture Partners,Top 500,237,Los Altos,CA,,https://www.sec.gov/edgar/search/#/q=%22Matter%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/327181,0,0,0,0,0,2,2
+Alpha Edison,Top 500,238,Los Angeles,CA,,https://www.sec.gov/edgar/search/#/q=%22Alpha%20Edison%22&forms=D,https://adviserinfo.sec.gov/firm/summary/284514,0,0,0,0,0,34,3
+Haystack,Top 500,239,San Francisco,CA,http://www.haystack.vc,https://www.sec.gov/edgar/search/#/q=%22Haystack%22&forms=D,https://adviserinfo.sec.gov/firm/summary/292586,0,0,0,0,0,17,2
+Third Kind Venture Capital,Top 500,240,New York,NY,http://www.3kvc.com,https://www.sec.gov/edgar/search/#/q=%22Third%20Kind%20Venture%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288091,0,0,0,0,0,7,2
+Navitas Capital,Top 500,241,Culver City,CA,https://navitascap.com/,https://www.sec.gov/edgar/search/#/q=%22Navitas%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309027,0,0,0,0,0,12,3
+Morpheus,Top 500,242,Sherman Oaks,CA,http://www.morpheus.com,https://www.sec.gov/edgar/search/#/q=%22Morpheus%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285726,0,0,0,0,0,14,4
+Zigg Capital,Top 500,243,New York,NY,https://www.ziggcap.com,https://www.sec.gov/edgar/search/#/q=%22Zigg%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300580,0,0,0,0,0,12,1
+Enlightened Hospitality Investments,Top 500,244,New York,NY,https://www.ushgnyc.com/enlightened-hospitality-investments/,https://www.sec.gov/edgar/search/#/q=%22Enlightened%20Hospitality%20Investments%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285719,0,0,0,0,0,4,2
+8090 Industries,Top 500,245,New York,NY,http://www.8090industries.com,https://www.sec.gov/edgar/search/#/q=%228090%20Industries%22&forms=D,https://adviserinfo.sec.gov/firm/summary/323356,0,0,0,0,0,16,2
+Alta Partners,Top 500,246,Jackson,WY,http://www.altapartners.com,https://www.sec.gov/edgar/search/#/q=%22Alta%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288423,0,0,0,0,1,4,4
+Jackson Square Ventures,Top 500,247,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Jackson%20Square%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170928,0,0,0,0,0,8,3
+Tru Arrow,Top 500,248,New York,NY,https://www.truarrow.com,https://www.sec.gov/edgar/search/#/q=%22Tru%20Arrow%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316225,0,0,0,0,0,10,6
+Rosecliff Venture,Top 500,249,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Rosecliff%20Venture%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300188,0,0,0,0,0,10,3
+Ylv,Top 500,251,Mill Valley,CA,,https://www.sec.gov/edgar/search/#/q=%22Ylv%22&forms=D,https://adviserinfo.sec.gov/firm/summary/168740,0,0,0,0,0,5,2
+Founder Collective,Top 500,252,Cambridge,MA,https://www.foundercollective.co,https://www.sec.gov/edgar/search/#/q=%22Founder%20Collective%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161453,0,0,0,0,0,12,4
+Root Ventures Manager,Top 500,253,San Francisco,CA,http://www.root.vc,https://www.sec.gov/edgar/search/#/q=%22Root%20Ventures%20Manager%22&forms=D,https://adviserinfo.sec.gov/firm/summary/175079,0,0,0,0,0,32,1
+Cowboy Capital,Top 500,256,Palo Alto,CA,,https://www.sec.gov/edgar/search/#/q=%22Cowboy%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165571,0,0,0,0,0,6,2
+Hunniwell Lake Ventures,Top 500,257,Palo Alto,CA,http://www.hunniwell.com,https://www.sec.gov/edgar/search/#/q=%22Hunniwell%20Lake%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/339411,0,0,0,0,0,6,3
+Maveron,Top 500,258,Seattle,WA,http://www.maveron.com/,https://www.sec.gov/edgar/search/#/q=%22Maveron%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160495,0,0,0,0,0,16,3
+Razor's Edge Ventures Iii,Top 500,260,Reston,VA,,https://www.sec.gov/edgar/search/#/q=%22Razor%27s%20Edge%20Ventures%20Iii%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319605,0,0,0,0,0,3,6
+Baseline Ventures,Top 500,261,Jackson,WY,http://baselinev.com,https://www.sec.gov/edgar/search/#/q=%22Baseline%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294309,0,0,0,0,0,10,1
+Builders VC,Top 500,263,San Francisco,CA,http://www.builders.vc,https://www.sec.gov/edgar/search/#/q=%22Builders%20VC%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288444,0,0,0,0,0,12,1
+Tq Ventures,Top 500,265,New York,NY,https://www.tqventures.com/,https://www.sec.gov/edgar/search/#/q=%22Tq%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/313268,0,0,0,0,0,4,3
+Equal Ventures,Top 500,267,New York,NY,https://equal.vc/,https://www.sec.gov/edgar/search/#/q=%22Equal%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304885,0,0,0,0,0,5,1
+Harpoon,Top 500,268,San Diego,CA,https://www.harpoon.vc/,https://www.sec.gov/edgar/search/#/q=%22Harpoon%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305129,0,0,0,0,0,10,1
+Shine Capital,Top 500,270,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Shine%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/311659,1,0,0,0,0,7,2
+Nanodimension,Top 500,271,Woodside,CA,https://nd.capital,https://www.sec.gov/edgar/search/#/q=%22Nanodimension%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162764,0,0,0,0,0,7,6
+The Gp Manager,Top 500,272,San Francisco,CA,https://www.thegp.com/,https://www.sec.gov/edgar/search/#/q=%22The%20Gp%20Manager%22&forms=D,https://adviserinfo.sec.gov/firm/summary/321178,0,0,0,0,0,6,4
+Alignment Growth,Top 500,274,New York,NY,https://alignmentgrowth.com/,https://www.sec.gov/edgar/search/#/q=%22Alignment%20Growth%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319136,0,0,0,0,0,2,3
+Pivotal bioVenture Partners,Top 500,275,San Francisco,CA,https://pivotalbiovp.com,https://www.sec.gov/edgar/search/#/q=%22Pivotal%20bioVenture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/287988,0,0,0,0,1,2,6
+Archerman Capital,Top 500,276,Boston,MA,http://www.archermancap.com,https://www.sec.gov/edgar/search/#/q=%22Archerman%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/296997,0,0,0,0,0,8,1
+J2 Ventures,Top 500,277,Boston,MA,https://www.j2vp.com/,https://www.sec.gov/edgar/search/#/q=%22J2%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/317140,2,0,0,0,0,22,2
+Angeleno Group,Top 500,278,Beverly Hills,CA,http://www.angelenogroup.com,https://www.sec.gov/edgar/search/#/q=%22Angeleno%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/159677,0,0,0,0,0,9,3
+Gsv Ventures,Top 500,279,Chicago,IL,,https://www.sec.gov/edgar/search/#/q=%22Gsv%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285043,0,0,0,0,0,15,2
+Basis Set Ventures,Top 500,280,Menlo Park,CA,https://www.basisset.com,https://www.sec.gov/edgar/search/#/q=%22Basis%20Set%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289323,0,0,0,0,0,1,2
+Sway Ventures,Top 500,281,Newport Beach,CA,,https://www.sec.gov/edgar/search/#/q=%22Sway%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170302,0,0,0,0,0,24,3
+Elevar Equity,Top 500,283,Seattle,WA,,https://www.sec.gov/edgar/search/#/q=%22Elevar%20Equity%22&forms=D,https://adviserinfo.sec.gov/firm/summary/175214,0,0,0,0,0,4,6
+Be Better Tomorrow,Top 500,284,San Francisco,CA,http://btv.vc,https://www.sec.gov/edgar/search/#/q=%22Be%20Better%20Tomorrow%22&forms=D,https://adviserinfo.sec.gov/firm/summary/314347,0,0,0,0,0,8,2
+Work-Bench,Top 500,285,New York,NY,https://www.work-bench.com,https://www.sec.gov/edgar/search/#/q=%22Work-Bench%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289087,0,0,0,0,0,11,2
+Razor's Edge Gp Iv,Top 500,286,Reston,VA,,https://www.sec.gov/edgar/search/#/q=%22Razor%27s%20Edge%20Gp%20Iv%22&forms=D,https://adviserinfo.sec.gov/firm/summary/333731,0,0,0,0,0,2,6
+Heavybit,Top 500,288,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Heavybit%22&forms=D,https://adviserinfo.sec.gov/firm/summary/291776,0,0,0,0,0,11,3
+Brv,Top 500,289,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Brv%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160704,0,0,0,0,0,5,2
+Autotech,Top 500,291,Menlo Park,CA,http://www.autotechvc.com,https://www.sec.gov/edgar/search/#/q=%22Autotech%22&forms=D,https://adviserinfo.sec.gov/firm/summary/282525,0,0,0,0,0,7,7
+Snr Ventures,Top 500,292,Seattle,WA,https://snr.vc,https://www.sec.gov/edgar/search/#/q=%22Snr%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/282706,0,0,0,0,0,8,2
+Mpi Fund,Top 500,293,Coral Springs,FL,https://matrixpartners.in,https://www.sec.gov/edgar/search/#/q=%22Mpi%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/326059,0,0,0,0,0,2,4
+Clear Venture,Top 500,294,Palo Alto,CA,http://clear.ventures,https://www.sec.gov/edgar/search/#/q=%22Clear%20Venture%22&forms=D,https://adviserinfo.sec.gov/firm/summary/282991,0,0,0,0,0,3,2
+Boost Vc,Top 500,295,San Mateo,CA,http://www.boost.vc,https://www.sec.gov/edgar/search/#/q=%22Boost%20Vc%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285148,0,0,0,0,0,7,2
+Danhua Capital,Top 500,296,Menlo Park,CA,,https://www.sec.gov/edgar/search/#/q=%22Danhua%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170108,0,0,0,0,0,2,1
+K Fund Capital,Top 500,297,Los Angeles,CA,,https://www.sec.gov/edgar/search/#/q=%22K%20Fund%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/318110,0,0,0,0,0,10,3
+Mucker Early,Top 500,298,Austin,TX,,https://www.sec.gov/edgar/search/#/q=%22Mucker%20Early%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309797,0,0,0,0,0,2,3
+Fusion Fund Silicon Valley,Top 500,299,Palo Alto,CA,http://www.fusionfund.com,https://www.sec.gov/edgar/search/#/q=%22Fusion%20Fund%20Silicon%20Valley%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289902,0,0,0,0,0,6,1
+Rho Capital Partners,Top 500,300,New York,NY,http://www.rho.com,https://www.sec.gov/edgar/search/#/q=%22Rho%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160655,0,0,0,0,0,8,5
+Resolute.Vc,Top 500,301,San Francisco,CA,http://www.resolute.vc,https://www.sec.gov/edgar/search/#/q=%22Resolute.Vc%22&forms=D,https://adviserinfo.sec.gov/firm/summary/167636,0,0,0,0,0,15,2
+Yosemite,Top 500,302,San Francisco,CA,https://yosemite.co,https://www.sec.gov/edgar/search/#/q=%22Yosemite%22&forms=D,https://adviserinfo.sec.gov/firm/summary/326764,0,0,0,0,0,3,4
+Third Prime Capital,Top 500,303,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Third%20Prime%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/286375,0,0,0,0,0,8,5
+Sempervirens Ventures,Top 500,304,San Mateo,CA,http://www.sempervirensvc.com,https://www.sec.gov/edgar/search/#/q=%22Sempervirens%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301371,0,0,0,0,0,10,5
+Bicycle Capital,Top 500,306,Coconut Grove,FL,http://bicycle.capital,https://www.sec.gov/edgar/search/#/q=%22Bicycle%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/328090,0,0,0,0,0,1,5
+Lyfe U.S,Top 500,307,Menlo Park,CA,http://www.lyfecapital.com/english/,https://www.sec.gov/edgar/search/#/q=%22Lyfe%20U.S%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306495,0,0,0,0,0,2,1
+Winslow Capital,Top 500,308,Minneapolis,MN,https://www.winslowcapital.com,https://www.sec.gov/edgar/search/#/q=%22Winslow%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/106940,0,0,0,0,1,3,5
+Rps,Top 500,309,Los Altos,CA,,https://www.sec.gov/edgar/search/#/q=%22Rps%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306091,0,0,0,0,0,4,2
+Fuel Venture Capital Partners,Top 500,310,Miami,FL,https://fuelventurecapital.com/,https://www.sec.gov/edgar/search/#/q=%22Fuel%20Venture%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304225,0,0,0,0,0,40,2
+Woori Venture Partners Us,Top 500,311,Palo Alto,CA,http://woorivp.us,https://www.sec.gov/edgar/search/#/q=%22Woori%20Venture%20Partners%20Us%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310495,0,0,0,0,0,5,4
+Gron Ventures,Top 500,312,Newport Beach,CA,http://www.gron.vc,https://www.sec.gov/edgar/search/#/q=%22Gron%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305564,0,0,0,0,0,3,2
+Entrepreneurs Roundtable Accelerator,Top 500,313,New York,NY,http://www.eranyc.com,https://www.sec.gov/edgar/search/#/q=%22Entrepreneurs%20Roundtable%20Accelerator%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289820,0,0,0,0,0,15,3
+Westly Capital Management Iii,Top 500,314,Menlo Park,CA,https://www.westlygroup.com,https://www.sec.gov/edgar/search/#/q=%22Westly%20Capital%20Management%20Iii%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285571,0,0,0,0,0,5,2
+Manhattan West Asset,Top 500,315,Los Angeles,CA,,https://www.sec.gov/edgar/search/#/q=%22Manhattan%20West%20Asset%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283630,0,0,0,0,1,53,6
+Liveoak Management Services,Top 500,316,Austin,TX,,https://www.sec.gov/edgar/search/#/q=%22Liveoak%20Management%20Services%22&forms=D,https://adviserinfo.sec.gov/firm/summary/166879,0,0,0,0,0,9,5
+Ballast Point Ventures,Top 500,317,Tampa,FL,https://www.ballastpointventures.com,https://www.sec.gov/edgar/search/#/q=%22Ballast%20Point%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162111,0,0,0,0,0,8,4
+Mac Venture Capital,Top 500,318,Los Angeles,CA,,https://www.sec.gov/edgar/search/#/q=%22Mac%20Venture%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308907,0,0,0,0,0,3,5
+North Island Ventures,Top 500,319,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22North%20Island%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309291,0,0,0,1,0,5,5
+MVP Ventures,Top 500,320,Menlo Park,CA,https://www.mvp-vc.com/,https://www.sec.gov/edgar/search/#/q=%22MVP%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/333816,2,0,0,0,0,102,10
+Ignition Ventures,Top 500,321,Bellevue,WA,http://www.ignition.vc,https://www.sec.gov/edgar/search/#/q=%22Ignition%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/167529,0,0,0,0,0,4,3
+Boardman Bay Capital,Top 500,322,New York,NY,http://www.boardmanbay.com,https://www.sec.gov/edgar/search/#/q=%22Boardman%20Bay%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/164577,0,0,0,0,0,15,3
+S28 Capital,Top 500,323,San Francisco,CA,http://s28capital.com,https://www.sec.gov/edgar/search/#/q=%22S28%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281047,0,0,0,0,0,3,1
+Bow Capital,Top 500,324,Menlo Park,CA,,https://www.sec.gov/edgar/search/#/q=%22Bow%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285101,0,0,0,0,0,3,2
+Trustventures,Top 500,325,Austin,TX,https://www.trustventures.com/,https://www.sec.gov/edgar/search/#/q=%22Trustventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/341366,0,0,0,0,0,3,2
+Contour Venture Partners,Top 500,326,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Contour%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162419,0,0,0,0,0,19,2
+Vine One Ventures,Top 500,327,New York,NY,https://www.vineventures.com,https://www.sec.gov/edgar/search/#/q=%22Vine%20One%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310665,0,0,0,0,0,17,2
+Voyager,Top 500,328,San Francisco,CA,https://www.voyagervc.com/,https://www.sec.gov/edgar/search/#/q=%22Voyager%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316020,0,0,0,0,0,4,3
+Andra Capital,Top 500,329,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Andra%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/314080,0,0,0,0,0,1,3
+Positive Selection Investment,Top 500,331,Greenwich,CT,https://www.regeneronventures.com,https://www.sec.gov/edgar/search/#/q=%22Positive%20Selection%20Investment%22&forms=D,https://adviserinfo.sec.gov/firm/summary/331469,0,0,0,0,0,1,3
+Walden Catalyst,Top 500,333,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Walden%20Catalyst%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315491,0,0,0,0,0,3,2
+Up Partners,Top 500,334,Santa Monica,CA,https://www.up.partners/,https://www.sec.gov/edgar/search/#/q=%22Up%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309765,0,0,0,0,0,8,3
+Blueprint Equity,Top 500,336,La Jolla,CA,https://www.crunchbase.com/organization/blueprint-equity,https://www.sec.gov/edgar/search/#/q=%22Blueprint%20Equity%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301470,0,0,0,0,0,4,2
+Arrowroot Capital,Top 500,337,Marina Del Rey,CA,,https://www.sec.gov/edgar/search/#/q=%22Arrowroot%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285193,0,0,0,0,0,9,2
+Noro-Moseley Partners,Top 500,338,Atlanta,GA,,https://www.sec.gov/edgar/search/#/q=%22Noro-Moseley%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162877,0,0,0,0,0,4,3
+DAG Ventures,Top 500,340,Palo Alto,CA,https://www.dagventures.com/,https://www.sec.gov/edgar/search/#/q=%22DAG%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162705,0,0,0,0,1,12,10
+Wonder Ventures,Top 500,341,Santa Monica,CA,http://www.wondervc.com/,https://www.sec.gov/edgar/search/#/q=%22Wonder%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/173946,0,0,0,0,0,12,1
+Vertical Venture Partners,Top 500,342,Palo Alto,CA,https://vvp.vc,https://www.sec.gov/edgar/search/#/q=%22Vertical%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288845,0,0,0,0,0,16,1
+Mediatech Administrative V,Top 500,343,Palo Alto,CA,http://www.allegiscapital.com,https://www.sec.gov/edgar/search/#/q=%22Mediatech%20Administrative%20V%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301637,0,0,0,0,0,12,4
+Story Ventures,Top 500,344,Westport,CT,https://storyventures.vc/,https://www.sec.gov/edgar/search/#/q=%22Story%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305329,1,0,0,0,0,27,2
+Longwood,Top 500,345,Boston,MA,https://longwoodfund.com,https://www.sec.gov/edgar/search/#/q=%22Longwood%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281220,0,0,0,0,0,12,3
+Jump Capital,Top 500,346,Chicago,IL,https://jumpcap.com/,https://www.sec.gov/edgar/search/#/q=%22Jump%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283024,0,0,0,0,0,7,5
+Variant,Top 500,347,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Variant%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306409,0,0,0,0,0,8,4
+Smith Point Capital,Top 500,348,San Francisco,CA,https://smithpointcapital.com/,https://www.sec.gov/edgar/search/#/q=%22Smith%20Point%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/327303,0,0,0,0,0,1,4
+Fuse,Top 500,349,Bellevue,WA,,https://www.sec.gov/edgar/search/#/q=%22Fuse%22&forms=D,https://adviserinfo.sec.gov/firm/summary/314167,0,0,0,0,0,7,4
+American Family Ventures,Top 500,351,Madison,WI,https://www.amfamventures.com/,https://www.sec.gov/edgar/search/#/q=%22American%20Family%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305055,0,0,0,0,0,4,3
+Link Ventures,Top 500,352,Cambridge,MA,,https://www.sec.gov/edgar/search/#/q=%22Link%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319263,0,0,0,0,0,5,5
+Oss Capital,Top 500,353,San Francisco,CA,https://oss.capital/,https://www.sec.gov/edgar/search/#/q=%22Oss%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/314805,0,0,0,0,0,6,1
+Race Capital,Top 500,354,Palo Alto,CA,http://www.race.capital,https://www.sec.gov/edgar/search/#/q=%22Race%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/324710,0,0,0,0,0,5,4
+Vast Ventures,Top 500,355,Ft. Lauderdale,FL,http://www.vastvc.com,https://www.sec.gov/edgar/search/#/q=%22Vast%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316553,0,0,0,0,0,17,2
+Ludlow Management Group,Top 500,356,Oak Park,MI,http://www.ludlowventures.com,https://www.sec.gov/edgar/search/#/q=%22Ludlow%20Management%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283433,0,0,0,0,0,9,2
+Causeway Management Ii,Top 500,357,Cambridge,MA,https://causeway.vc,https://www.sec.gov/edgar/search/#/q=%22Causeway%20Management%20Ii%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301351,0,0,0,0,0,2,4
+Adjacent Ventures,Top 500,358,New York,NY,https://www.adjacent.com/,https://www.sec.gov/edgar/search/#/q=%22Adjacent%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306888,0,0,0,0,0,6,1
+Cobalt Investment,Top 500,359,Santa Monica,CA,http://www.cobalt.la,https://www.sec.gov/edgar/search/#/q=%22Cobalt%20Investment%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300974,0,0,0,0,0,12,2
+Underscore.Vc,Top 500,360,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Underscore.Vc%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283164,0,0,0,0,0,9,5
+Crossbeam Venture Partners,Top 500,361,New York,NY,https://crossbeam.vc/,https://www.sec.gov/edgar/search/#/q=%22Crossbeam%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309047,0,0,0,0,0,12,4
+Long River Capital Management Ii,Top 500,362,Boston,MA,https://www.lrvhealth.com,https://www.sec.gov/edgar/search/#/q=%22Long%20River%20Capital%20Management%20Ii%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162448,0,0,0,0,0,4,3
+Evantic Capital,Top 500,364,Beverly Hills,CA,https://www.evanticcapital.com/,https://www.sec.gov/edgar/search/#/q=%22Evantic%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/338533,0,0,0,0,0,4,4
+Westriver,Top 500,365,Seattle,WA,,https://www.sec.gov/edgar/search/#/q=%22Westriver%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161921,0,0,0,0,0,27,1
+Next Coast Ventures,Top 500,366,Austin,TX,http://www.nextcoastventures.com,https://www.sec.gov/edgar/search/#/q=%22Next%20Coast%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283699,0,0,0,0,0,7,3
+Duration Ventures,Top 500,367,Palo Alto,CA,https://durationventures.com/,https://www.sec.gov/edgar/search/#/q=%22Duration%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/344403,0,0,0,0,0,1,3
+Cmt Asset,Top 500,368,Chicago,IL,,https://www.sec.gov/edgar/search/#/q=%22Cmt%20Asset%22&forms=D,https://adviserinfo.sec.gov/firm/summary/290487,0,0,0,0,0,14,4
+Ai Ventures,Top 500,370,Mountain View,CA,https://www.aifund.ai,https://www.sec.gov/edgar/search/#/q=%22Ai%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/290536,0,0,0,0,0,2,2
+Bgv Vc,Top 500,371,Menlo Park,CA,https://benhamouglobalventures.com/,https://www.sec.gov/edgar/search/#/q=%22Bgv%20Vc%22&forms=D,https://adviserinfo.sec.gov/firm/summary/298473,0,0,0,0,0,12,5
+Betaworks Ventures,Top 500,372,New York,NY,https://betaworksventures.com/,https://www.sec.gov/edgar/search/#/q=%22Betaworks%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285996,0,0,0,0,0,5,1
+Mercato Savory,Top 500,373,Draper,UT,http://www.savoryfund.com,https://www.sec.gov/edgar/search/#/q=%22Mercato%20Savory%22&forms=D,https://adviserinfo.sec.gov/firm/summary/336251,0,0,0,0,0,4,3
+Cultivation Capital,Top 500,374,St. Louis,MO,https://www.cultivationcapital.com,https://www.sec.gov/edgar/search/#/q=%22Cultivation%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/168734,0,0,0,0,0,17,8
+Cre Venture Capital,Top 500,375,Mahwah,NJ,,https://www.sec.gov/edgar/search/#/q=%22Cre%20Venture%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/317875,0,0,0,0,0,31,1
+Clean Energy Venture,Top 500,376,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Clean%20Energy%20Venture%22&forms=D,https://adviserinfo.sec.gov/firm/summary/292055,0,0,1,0,0,2,5
+Urban Innovation,Top 500,377,San Francisco,CA,http://www.urbaninnovationfund.com,https://www.sec.gov/edgar/search/#/q=%22Urban%20Innovation%22&forms=D,https://adviserinfo.sec.gov/firm/summary/325983,0,0,0,0,0,9,2
+Chicago Ventures Fund,Top 500,378,Chicago,IL,https://snapchat.com/add/chicagoventures,https://www.sec.gov/edgar/search/#/q=%22Chicago%20Ventures%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/321050,0,0,0,0,0,6,5
+Refactor Capital,Top 500,379,Burlingame,CA,https://www.refactor.com/,https://www.sec.gov/edgar/search/#/q=%22Refactor%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308137,0,0,0,0,0,12,1
+Footwork,Top 500,380,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Footwork%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315000,0,0,0,0,0,2,2
+Standard Capital Ventures,Top 500,381,Palo Alto,CA,https://standardcap.com,https://www.sec.gov/edgar/search/#/q=%22Standard%20Capital%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/338448,2,0,0,0,0,1,3
+Hatteras Venture Partners,Top 500,382,Durham,NC,http://hatterasvp.com,https://www.sec.gov/edgar/search/#/q=%22Hatteras%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/320715,0,0,0,0,0,2,6
+New Leaf Venture Partners,Top 500,383,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22New%20Leaf%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163897,0,0,0,0,0,9,4
+Omega Venture Partners,Top 500,384,Menlo Park,CA,,https://www.sec.gov/edgar/search/#/q=%22Omega%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/313339,0,0,0,0,0,3,1
+Eso Management Services,Top 500,385,San Mateo,CA,https://www.employeestockoptions.com,https://www.sec.gov/edgar/search/#/q=%22Eso%20Management%20Services%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165564,0,0,0,0,0,5,4
+Artiman Ventures,Top 500,386,Palo Alto,CA,,https://www.sec.gov/edgar/search/#/q=%22Artiman%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162908,0,0,0,0,0,12,2
+Aliment Capital,Top 500,387,Los Angeles,CA,http://www.alimentcap.com,https://www.sec.gov/edgar/search/#/q=%22Aliment%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285934,0,0,0,0,0,5,5
+Hlm,Top 500,388,Waltham,MA,http://www.hlminvestmentpartners.com,https://www.sec.gov/edgar/search/#/q=%22Hlm%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162337,0,0,0,0,0,7,5
+Tribeca Venture Partners,Top 500,389,New York,NY,http://www.tribecavp.com,https://www.sec.gov/edgar/search/#/q=%22Tribeca%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162988,0,0,0,0,0,10,2
+Regalis Solutions,Top 500,390,Menlo Park,CA,,https://www.sec.gov/edgar/search/#/q=%22Regalis%20Solutions%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300001,0,0,0,0,0,1,1
+Hyde Park Venture Partners,Top 500,391,Chicago,IL,http://www.hydeparkvp.com/,https://www.sec.gov/edgar/search/#/q=%22Hyde%20Park%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170730,0,0,0,0,0,9,6
+Aix Ventures,Top 500,392,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Aix%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/322702,0,0,0,0,0,3,1
+Artist Capital,Top 500,393,New York,NY,https://artistcapital.com/,https://www.sec.gov/edgar/search/#/q=%22Artist%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/296835,0,0,0,0,0,12,3
+Red Tree,Top 500,394,Redwood City,CA,,https://www.sec.gov/edgar/search/#/q=%22Red%20Tree%22&forms=D,https://adviserinfo.sec.gov/firm/summary/311115,0,0,0,0,0,5,3
+Alexander Capital Ventures,Top 500,395,The Villages,FL,https://www.alexandercapitalvm.com/,https://www.sec.gov/edgar/search/#/q=%22Alexander%20Capital%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306957,0,0,0,0,0,1,4
+Accelmed Partners Ii,Top 500,396,Miami Beach,FL,https://www.accelmed.com/,https://www.sec.gov/edgar/search/#/q=%22Accelmed%20Partners%20Ii%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308981,0,0,0,0,0,1,1
+Lock 8 Partners,Top 500,397,New York,NY,https://www.lock8partners.com,https://www.sec.gov/edgar/search/#/q=%22Lock%208%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319731,0,0,0,0,0,4,2
+Science Ventures,Top 500,398,Vista,CA,https://www.science-inc.com/home.html,https://www.sec.gov/edgar/search/#/q=%22Science%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/288721,0,0,0,0,0,11,4
+Luma Group,Top 500,399,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Luma%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/328200,0,0,0,0,0,1,3
+Tamarack Global Manager,Top 500,400,Greenwich,CT,https://www.tamarackglobal.com/,https://www.sec.gov/edgar/search/#/q=%22Tamarack%20Global%20Manager%22&forms=D,https://adviserinfo.sec.gov/firm/summary/314862,0,0,0,0,0,22,2
+Lewis & Clark Partners,Top 500,401,St. Louis,MO,,https://www.sec.gov/edgar/search/#/q=%22Lewis%20%26%20Clark%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/299686,0,0,0,0,0,8,6
+Snowpoint Ventures,Top 500,402,Palm Beach,FL,,https://www.sec.gov/edgar/search/#/q=%22Snowpoint%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/325382,0,0,0,0,1,17,2
+Mosaik Partners,Top 500,403,San Francisco,CA,http://www.mosaikpartners.com,https://www.sec.gov/edgar/search/#/q=%22Mosaik%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/171863,0,0,0,0,0,7,4
+Manchesterstory Fund,Top 500,404,West Des Moines,IA,,https://www.sec.gov/edgar/search/#/q=%22Manchesterstory%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/298873,0,0,0,0,0,7,7
+Sjf,Top 500,405,Durham,NC,,https://www.sec.gov/edgar/search/#/q=%22Sjf%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163253,0,0,0,0,0,6,10
+Mar Across,Top 500,406,Miami,FL,https://www.acrosscap.com,https://www.sec.gov/edgar/search/#/q=%22Mar%20Across%22&forms=D,https://adviserinfo.sec.gov/firm/summary/340175,0,0,1,0,0,10,3
+Chemistry Ventures,Top 500,407,San Francisco,CA,https://www.chemistry.vc/,https://www.sec.gov/edgar/search/#/q=%22Chemistry%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/334360,0,0,0,0,0,1,3
+Fca Venture Management Group,Top 500,409,Nashville,TN,https://www.fcavp.com,https://www.sec.gov/edgar/search/#/q=%22Fca%20Venture%20Management%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319574,0,0,0,0,0,3,5
+Wi Harper Group,Top 500,410,San Francisco,CA,https://wiharper.com/,https://www.sec.gov/edgar/search/#/q=%22Wi%20Harper%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161665,0,0,0,0,0,6,4
+True North Management Partners,Top 500,411,Westmont,IL,http://www.truenorthvp.com,https://www.sec.gov/edgar/search/#/q=%22True%20North%20Management%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162715,0,0,0,0,0,2,3
+Resolve Growth Partners,Top 500,412,Baltimore,MD,https://www.resolvegrowth.com,https://www.sec.gov/edgar/search/#/q=%22Resolve%20Growth%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304608,0,0,0,0,0,7,2
+Mhs Capital Management Iii,Top 500,413,San Francisco,CA,http://www.mhscapital.com/,https://www.sec.gov/edgar/search/#/q=%22Mhs%20Capital%20Management%20Iii%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308886,0,0,0,0,0,2,2
+Strong Ventures,Top 500,414,Los Angeles,CA,http://www.strongvc.com,https://www.sec.gov/edgar/search/#/q=%22Strong%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/166019,0,0,0,0,0,16,3
+Calibrate Ventures,Top 500,415,Pasadena,CA,,https://www.sec.gov/edgar/search/#/q=%22Calibrate%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/287636,0,0,0,0,0,18,2
+Crosscut Ventures,Top 500,416,Los Angeles,CA,,https://www.sec.gov/edgar/search/#/q=%22Crosscut%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165792,0,0,0,0,0,14,3
+Dhody Investment Group,Top 500,417,Miami Beach,FL,https://www.blueig.com/,https://www.sec.gov/edgar/search/#/q=%22Dhody%20Investment%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/318610,0,0,0,0,0,2,4
+Rocketship.Vc,Top 500,418,Sunnyvale,CA,https://www.rocketship.vc/,https://www.sec.gov/edgar/search/#/q=%22Rocketship.Vc%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301994,0,0,0,0,0,6,3
+Search Fund Accelerator,Top 500,419,New Orleans,LA,http://www.searchfundaccelerator.com,https://www.sec.gov/edgar/search/#/q=%22Search%20Fund%20Accelerator%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281491,0,0,0,0,0,8,4
+Clearstone Venture Partners,Top 500,420,Santa Monica,CA,https://www.clearstone.com,https://www.sec.gov/edgar/search/#/q=%22Clearstone%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160259,0,0,0,0,0,6,6
+Raptor Capital,Top 500,421,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Raptor%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161118,0,0,0,0,0,28,4
+E14,Top 500,422,Cambridge,MA,https://www.e14fund.com,https://www.sec.gov/edgar/search/#/q=%22E14%22&forms=D,https://adviserinfo.sec.gov/firm/summary/291870,1,0,0,0,0,16,3
+Will Ventures,Top 500,423,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Will%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306950,0,0,0,0,0,9,2
+Scribble Ventures,Top 500,424,Portola Valley,CA,https://scribble.vc,https://www.sec.gov/edgar/search/#/q=%22Scribble%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/313359,0,0,0,0,0,6,1
+Acorn Capital,Top 500,425,New York,NY,https://www.acornbioventures.com,https://www.sec.gov/edgar/search/#/q=%22Acorn%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304164,0,0,0,0,1,2,2
+Hcg Fund,Top 500,426,Raleigh,NC,https://www.hcgfunds.com,https://www.sec.gov/edgar/search/#/q=%22Hcg%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281615,0,0,0,0,0,10,5
+Otherwise Fund,Top 500,427,Mill Valley,CA,http://www.otherwisefund.com,https://www.sec.gov/edgar/search/#/q=%22Otherwise%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300047,0,0,0,0,0,14,1
+Ssm Partners,Top 500,428,Memphis,TN,http://ssmpartners.com/,https://www.sec.gov/edgar/search/#/q=%22Ssm%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161533,0,0,0,0,0,6,2
+Bip Capital Management Services,Top 500,429,Atlanta,GA,http://www.bipventures.vc,https://www.sec.gov/edgar/search/#/q=%22Bip%20Capital%20Management%20Services%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300757,0,0,0,0,0,17,6
+Bfv,Top 500,430,Austin,TX,https://brandfoundryvc.com,https://www.sec.gov/edgar/search/#/q=%22Bfv%22&forms=D,https://adviserinfo.sec.gov/firm/summary/311838,0,0,0,0,0,22,1
+Missionog,Top 500,431,Philadelphia,PA,,https://www.sec.gov/edgar/search/#/q=%22Missionog%22&forms=D,https://adviserinfo.sec.gov/firm/summary/282800,0,0,0,0,0,7,3
+Laramar Multi-Family Value Manager,Top 500,432,Chicago,IL,https://www.laramar.com,https://www.sec.gov/edgar/search/#/q=%22Laramar%20Multi-Family%20Value%20Manager%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161298,0,0,0,0,0,8,7
+Aligned Partners,Top 500,433,Los Altos,CA,http://www.alignedvc.com,https://www.sec.gov/edgar/search/#/q=%22Aligned%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165825,0,0,0,0,0,3,2
+Hivemind Capital Partners,Top 500,434,New York,NY,https://www.hivemindcapital.co/,https://www.sec.gov/edgar/search/#/q=%22Hivemind%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319077,0,0,0,0,0,6,3
+Biospring,Top 500,436,New York,NY,https://www.biospring.com,https://www.sec.gov/edgar/search/#/q=%22Biospring%22&forms=D,https://adviserinfo.sec.gov/firm/summary/321694,0,0,0,0,0,9,2
+Cantos Ventures,Top 500,438,San Francisco,CA,https://www.cantos.vc,https://www.sec.gov/edgar/search/#/q=%22Cantos%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312922,0,0,0,0,0,14,1
+Operator Collective,Top 500,439,Palo Alto,CA,https://operatorcollective.com/,https://www.sec.gov/edgar/search/#/q=%22Operator%20Collective%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304960,0,0,0,0,0,10,1
+Stellar Management Partners,Top 500,440,Short Hills,NJ,https://www.stellargcp.com/,https://www.sec.gov/edgar/search/#/q=%22Stellar%20Management%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/333500,0,0,0,0,0,5,4
+Konvoy,Top 500,441,Denver,CO,https://www.konvoy.vc,https://www.sec.gov/edgar/search/#/q=%22Konvoy%22&forms=D,https://adviserinfo.sec.gov/firm/summary/321077,0,0,0,0,0,7,3
+Overmatch Ventures,Top 500,442,Austin,TX,https://www.overmatch.vc/,https://www.sec.gov/edgar/search/#/q=%22Overmatch%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/339489,2,0,0,0,0,17,2
+Wasatch Equity Partners,Top 500,443,Logan,UT,https://pitchbook.com/profiles/investor/469999-99#investments,https://www.sec.gov/edgar/search/#/q=%22Wasatch%20Equity%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/326762,0,0,0,0,0,22,4
+Ovp,Top 500,444,Bala Cynwyd,PA,https://www.osagepartners.com,https://www.sec.gov/edgar/search/#/q=%22Ovp%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312970,0,0,0,0,0,4,4
+Corazon Group,Top 500,445,Chicago,IL,http://corazon.com/,https://www.sec.gov/edgar/search/#/q=%22Corazon%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/285865,0,0,0,0,0,6,3
+Narya Capital,Top 500,446,Columbus,OH,https://www.naryavc.com/,https://www.sec.gov/edgar/search/#/q=%22Narya%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/307707,0,0,0,0,0,2,2
+Courtside Ventures,Top 500,447,New York,NY,http://www.courtsidevc.com,https://www.sec.gov/edgar/search/#/q=%22Courtside%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306603,0,0,0,1,0,18,3
+Bison Ventures,Top 500,448,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Bison%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/322319,0,0,0,0,0,2,2
+Monograph Capital,Top 500,449,Fort Worth,TX,https://monograph.bio/,https://www.sec.gov/edgar/search/#/q=%22Monograph%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315988,0,0,1,0,0,2,5
+General Global Capital,Top 500,450,Wilmington,DE,https://www.genglobalcapital.com,https://www.sec.gov/edgar/search/#/q=%22General%20Global%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/318454,0,0,0,0,0,25,1
+Teamworthy Group,Top 500,451,Nashville,TN,http://teamworthy.com,https://www.sec.gov/edgar/search/#/q=%22Teamworthy%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/289766,0,0,0,0,0,5,1
+Leitmotif,Top 500,452,Palo Alto,CA,http://www.leitmotif.vc,https://www.sec.gov/edgar/search/#/q=%22Leitmotif%22&forms=D,https://adviserinfo.sec.gov/firm/summary/329025,0,0,0,0,0,1,2
+Dbafc,Top 500,453,San Francisco,CA,https://coda.io/@renegade-partners,https://www.sec.gov/edgar/search/#/q=%22Dbafc%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310088,0,0,0,0,0,3,2
+Pace Capital,Top 500,454,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Pace%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305085,0,0,0,0,0,2,2
+Dnx Ventures,Top 500,455,San Mateo,CA,,https://www.sec.gov/edgar/search/#/q=%22Dnx%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301664,0,0,0,0,0,2,3
+Spero,Top 500,456,Burlingame,CA,,https://www.sec.gov/edgar/search/#/q=%22Spero%22&forms=D,https://adviserinfo.sec.gov/firm/summary/329143,0,0,0,0,0,3,2
+Founders Iv General Partner,Top 500,458,Seattle,WA,http://www.founderscoop.com/,https://www.sec.gov/edgar/search/#/q=%22Founders%20Iv%20General%20Partner%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294007,0,0,0,0,0,1,3
+New Rhein Healthcare Investors,Top 500,459,Philadelphia,PA,,https://www.sec.gov/edgar/search/#/q=%22New%20Rhein%20Healthcare%20Investors%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300842,0,0,0,0,0,6,4
+Nvp Capital,Top 500,460,New York,NY,https://nvpcap.com/,https://www.sec.gov/edgar/search/#/q=%22Nvp%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/339603,0,0,0,0,0,4,2
+Blisce Us,Top 500,461,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Blisce%20Us%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301960,0,0,0,0,0,9,2
+The House Fund,Top 500,462,Berkeley,CA,http://www.thehouse.fund,https://www.sec.gov/edgar/search/#/q=%22The%20House%20Fund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/282494,9,0,0,0,0,19,1
+Mohr Davidow Ventures,Top 500,463,San Mateo,CA,http://www.mdv.com/,https://www.sec.gov/edgar/search/#/q=%22Mohr%20Davidow%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163182,0,0,0,0,0,5,5
+Energy Innovation Capital,Top 500,464,Orinda,CA,http://energyinnovationcapital.com/,https://www.sec.gov/edgar/search/#/q=%22Energy%20Innovation%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/283206,0,0,0,0,0,12,5
+Social Leverage,Top 500,465,Scottsdale,AZ,http://www.socialleverage.com,https://www.sec.gov/edgar/search/#/q=%22Social%20Leverage%22&forms=D,https://adviserinfo.sec.gov/firm/summary/292690,0,0,0,0,0,11,4
+Right Side Capital,Top 500,466,San Francisco,CA,http://www.rightsidecapital.com,https://www.sec.gov/edgar/search/#/q=%22Right%20Side%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/166062,0,0,0,0,0,10,3
+Rembrandt Venture Partners,Top 500,467,Laramie,WY,http://www.rvpvc.com,https://www.sec.gov/edgar/search/#/q=%22Rembrandt%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/160155,0,0,0,0,0,12,2
+Brewer Lane,Top 500,468,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Brewer%20Lane%22&forms=D,https://adviserinfo.sec.gov/firm/summary/307293,0,0,0,0,0,2,1
+Bolt Innovation,Top 500,469,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Bolt%20Innovation%22&forms=D,https://adviserinfo.sec.gov/firm/summary/192524,0,0,0,0,0,2,9
+Level Ventures,Top 500,470,Sunny Isles Beach,FL,http://www.levelvc.com,https://www.sec.gov/edgar/search/#/q=%22Level%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/323733,0,0,0,0,0,11,3
+Storr Group,Top 500,471,West Palm Beach,FL,,https://www.sec.gov/edgar/search/#/q=%22Storr%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/324212,0,0,0,0,0,4,2
+1984 Ventures,Top 500,472,New York,NY,http://1984.vc,https://www.sec.gov/edgar/search/#/q=%221984%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/291489,0,0,0,0,0,8,1
+Deepwater Asset,Top 500,473,Minneapolis,MN,,https://www.sec.gov/edgar/search/#/q=%22Deepwater%20Asset%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316507,0,0,0,0,1,10,3
+Sinewave Ventures,Top 500,474,Mclean,VA,http://www.sinewave.vc,https://www.sec.gov/edgar/search/#/q=%22Sinewave%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/281260,0,0,0,0,0,21,1
+Asymmetric Capital Partners,Top 500,475,Boston,MA,,https://www.sec.gov/edgar/search/#/q=%22Asymmetric%20Capital%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315882,0,0,0,0,0,2,2
+Blue Bear Investment Group,Top 500,476,Jackson,WY,https://www.bluebearcap.com,https://www.sec.gov/edgar/search/#/q=%22Blue%20Bear%20Investment%20Group%22&forms=D,https://adviserinfo.sec.gov/firm/summary/308460,0,0,0,0,0,5,1
+Grotech,Top 500,477,Owings Mills,MD,https://www.grotech.com,https://www.sec.gov/edgar/search/#/q=%22Grotech%22&forms=D,https://adviserinfo.sec.gov/firm/summary/162772,0,0,0,0,0,5,11
+Optimist Ventures,Top 500,478,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Optimist%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/337808,0,0,0,0,0,2,2
+Tvc Capital,Top 500,479,La Jolla,CA,http://www.tvccapital.com/,https://www.sec.gov/edgar/search/#/q=%22Tvc%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163541,0,0,0,0,0,6,3
+Motley Fool Ventures,Top 500,480,Alexandria,VA,https://www.foolventures.com,https://www.sec.gov/edgar/search/#/q=%22Motley%20Fool%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/298748,0,0,0,0,0,2,5
+Jam Special Opportunity Ventures,Top 500,481,Atlanta,GA,,https://www.sec.gov/edgar/search/#/q=%22Jam%20Special%20Opportunity%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/324330,0,0,0,0,0,3,5
+Ankona,Top 500,482,Newport Beach,CA,https://www.ankona.com/,https://www.sec.gov/edgar/search/#/q=%22Ankona%22&forms=D,https://adviserinfo.sec.gov/firm/summary/305665,0,0,0,0,0,5,4
+K9 Ventures,Top 500,483,Palo Alto,CA,https://www.k9ventures.com/,https://www.sec.gov/edgar/search/#/q=%22K9%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/165537,0,0,0,0,0,3,1
+Blue Heron Capital,Top 500,484,Richmond,VA,http://www.blueheroncap.com,https://www.sec.gov/edgar/search/#/q=%22Blue%20Heron%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/300018,1,0,0,0,0,23,2
+Datatribe Foundry,Top 500,485,Fulton,MD,,https://www.sec.gov/edgar/search/#/q=%22Datatribe%20Foundry%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315206,0,0,0,0,0,3,4
+Bioventures Investors,Top 500,486,Westborough,MA,http://www.bioventuresinvestors.com,https://www.sec.gov/edgar/search/#/q=%22Bioventures%20Investors%22&forms=D,https://adviserinfo.sec.gov/firm/summary/161520,0,0,0,0,0,6,7
+Viewpoint Ventures,Top 500,487,New York,NY,https://viewpoint.vc/,https://www.sec.gov/edgar/search/#/q=%22Viewpoint%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319399,0,0,0,0,0,3,2
+Archetype,Top 500,488,New York,NY,https://www.archetype.fund/,https://www.sec.gov/edgar/search/#/q=%22Archetype%22&forms=D,https://adviserinfo.sec.gov/firm/summary/316144,0,0,0,0,0,4,2
+Las Olas Venture Capital,Top 500,489,Fort Lauderdale,FL,,https://www.sec.gov/edgar/search/#/q=%22Las%20Olas%20Venture%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/304233,0,0,0,0,0,13,4
+Breakout,Top 500,491,San Francisco,CA,http://breakout.vc/,https://www.sec.gov/edgar/search/#/q=%22Breakout%22&forms=D,https://adviserinfo.sec.gov/firm/summary/286227,0,0,0,0,0,4,2
+Amino Capital,Top 500,492,Palo Alto,CA,,https://www.sec.gov/edgar/search/#/q=%22Amino%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/209511,0,0,0,0,0,8,2
+Kingsbridge Investment Partners,Top 500,493,Las Vegas,NV,https://www.kingsbridgealts.com,https://www.sec.gov/edgar/search/#/q=%22Kingsbridge%20Investment%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/336502,0,0,0,0,0,8,8
+Xfund,Top 500,494,Palo Alto,CA,,https://www.sec.gov/edgar/search/#/q=%22Xfund%22&forms=D,https://adviserinfo.sec.gov/firm/summary/176521,0,0,0,0,0,6,1
+Metaprop,Top 500,495,New York,NY,https://www.proptech101.com,https://www.sec.gov/edgar/search/#/q=%22Metaprop%22&forms=D,https://adviserinfo.sec.gov/firm/summary/297815,0,0,0,0,0,12,5
+Altitude Ventures,Top 500,496,Kirkland,WA,http://www.altitudelsv.com/,https://www.sec.gov/edgar/search/#/q=%22Altitude%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/269981,0,0,0,0,0,6,1
+Offline Ventures,Top 500,497,Mill Valley,CA,https://offline.vc/,https://www.sec.gov/edgar/search/#/q=%22Offline%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/310724,0,0,0,0,0,4,4
+Trust Ventures Capital,Top 500,498,Austin,TX,,https://www.sec.gov/edgar/search/#/q=%22Trust%20Ventures%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/297276,0,0,0,0,0,19,2
+Active Venture Partners,Top 500,499,San Antonio,TX,,https://www.sec.gov/edgar/search/#/q=%22Active%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/294383,1,0,0,0,0,6,1
+Scrum Ventures,Top 500,500,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Scrum%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/196511,0,0,0,0,0,7,1
+Eldon Pass,Top 500,501,Boerne,TX,,https://www.sec.gov/edgar/search/#/q=%22Eldon%20Pass%22&forms=D,https://adviserinfo.sec.gov/firm/summary/337769,0,0,0,0,0,7,3
+Plus Capital,Top 500,502,Venice,CA,http://pluscapital.com/,https://www.sec.gov/edgar/search/#/q=%22Plus%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/167459,1,0,0,0,0,15,5
+11.2 Capital,Top 500,503,Las Vegas,NV,http://www.112capital.com,https://www.sec.gov/edgar/search/#/q=%2211.2%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/170078,0,0,0,0,1,4,2
+THVC,Top 500,504,San Francisco,CA,https://www.thvc.co/,https://www.sec.gov/edgar/search/#/q=%22THVC%22&forms=D,https://adviserinfo.sec.gov/firm/summary/313697,0,0,0,0,0,29,1
+Helena Special Investments,Top 500,505,New York,NY,https://www.helena.org,https://www.sec.gov/edgar/search/#/q=%22Helena%20Special%20Investments%22&forms=D,https://adviserinfo.sec.gov/firm/summary/317076,0,0,0,0,0,14,4
+RH NV,Top 500,506,New York,NY,https://www.redesignhealth.com/,https://www.sec.gov/edgar/search/#/q=%22RH%20NV%22&forms=D,https://adviserinfo.sec.gov/firm/summary/325398,0,0,1,0,0,16,3
+Full In Partners,Top 500,508,New York,NY,https://www.fullin.com,https://www.sec.gov/edgar/search/#/q=%22Full%20In%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309967,0,0,0,0,0,8,3
+Future Positive,Top 500,509,New York,NY,https://www.futurepositive.com/,https://www.sec.gov/edgar/search/#/q=%22Future%20Positive%22&forms=D,https://adviserinfo.sec.gov/firm/summary/309644,0,0,0,0,0,17,4
+Outsiders Venture Partners,Top 500,510,Norwalk,CT,,https://www.sec.gov/edgar/search/#/q=%22Outsiders%20Venture%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/324799,1,0,0,0,0,2,3
+Wasatch Management Partners,Top 500,511,Salt Lake City,UT,http://www.epicvc.com,https://www.sec.gov/edgar/search/#/q=%22Wasatch%20Management%20Partners%22&forms=D,https://adviserinfo.sec.gov/firm/summary/113322,0,0,0,0,0,7,2
+CIV Investment,Top 500,512,Venice,CA,https://civ.co,https://www.sec.gov/edgar/search/#/q=%22CIV%20Investment%22&forms=D,https://adviserinfo.sec.gov/firm/summary/331467,0,0,0,0,0,3,3
+Noosphere Ventures,Top 500,514,Mountain View,CA,https://noosphereventures.com/,https://www.sec.gov/edgar/search/#/q=%22Noosphere%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/173287,0,0,0,0,0,1,2
+GHIC,Top 500,515,New York,NY,https://ghicfunds.org/,https://www.sec.gov/edgar/search/#/q=%22GHIC%22&forms=D,https://adviserinfo.sec.gov/firm/summary/330225,0,0,0,0,0,2,4
+Ensemble VC,Top 500,516,Austin,TX,https://www.ensemble.vc/,https://www.sec.gov/edgar/search/#/q=%22Ensemble%20VC%22&forms=D,https://adviserinfo.sec.gov/firm/summary/317056,0,0,0,0,0,6,2
+ff Venture Capital,Top 500,517,New York,NY,http://www.ffvc.com,https://www.sec.gov/edgar/search/#/q=%22ff%20Venture%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/163509,0,0,0,0,0,23,2
+Dynamo,Top 500,518,Chattanooga,TN,https://www.dynamo.vc,https://www.sec.gov/edgar/search/#/q=%22Dynamo%22&forms=D,https://adviserinfo.sec.gov/firm/summary/306610,0,0,0,0,0,13,4
+Audacious,Top 500,519,San Francisco,CA,,https://www.sec.gov/edgar/search/#/q=%22Audacious%22&forms=D,https://adviserinfo.sec.gov/firm/summary/312217,0,0,0,0,0,6,1
+Conversion Capital,Top 500,520,Fulton,MD,,https://www.sec.gov/edgar/search/#/q=%22Conversion%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/301524,0,0,0,0,0,4,1
+Millennium New Horizons,Top 500,521,New York,NY,https://www.mnh.vc,https://www.sec.gov/edgar/search/#/q=%22Millennium%20New%20Horizons%22&forms=D,https://adviserinfo.sec.gov/firm/summary/325455,0,0,0,0,0,6,3
+Critical Frontier,Top 500,522,Montecito,CA,https://www.yieldcapitalpartners.com,https://www.sec.gov/edgar/search/#/q=%22Critical%20Frontier%22&forms=D,https://adviserinfo.sec.gov/firm/summary/172281,3,0,0,0,0,12,2
+Interlagos Capital,Top 500,523,El Segundo,CA,https://interlagos.com/,https://www.sec.gov/edgar/search/#/q=%22Interlagos%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/334145,0,0,0,0,0,5,1
+Carbide Ventures,Top 500,524,Palo Alto,CA,https://www.carbideventures.com/,https://www.sec.gov/edgar/search/#/q=%22Carbide%20Ventures%22&forms=D,https://adviserinfo.sec.gov/firm/summary/319214,0,0,0,0,0,3,3
+Antler Innovation US,Top 500,525,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Antler%20Innovation%20US%22&forms=D,https://adviserinfo.sec.gov/firm/summary/315775,0,0,0,0,0,5,8
+Taiwania Capital,Top 500,526,Santa Clara,CA,http://www.taiwaniacapital.com,https://www.sec.gov/edgar/search/#/q=%22Taiwania%20Capital%22&forms=D,https://adviserinfo.sec.gov/firm/summary/293352,0,0,0,0,0,4,2
+Era Global Technologies,Top 500,527,New York,NY,,https://www.sec.gov/edgar/search/#/q=%22Era%20Global%20Technologies%22&forms=D,https://adviserinfo.sec.gov/firm/summary/339601,0,0,0,0,0,18,2

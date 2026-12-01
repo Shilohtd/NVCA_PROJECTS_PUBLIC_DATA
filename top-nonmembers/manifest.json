@@ -1,0 +1,48 @@
+{
+ "title": "Top US VC Firms Not in NVCA (Form ADV)",
+ "subtitle": "The top 100 US VC firms, top 50 VC funds of funds and top 25 crossover investors outside NVCA, ranked from public SEC Form ADV data, with monthly changes.",
+ "tabs": [
+  {
+   "name": "Top 100 Non-Members",
+   "slug": "top-100-non-members",
+   "rows": 100,
+   "firm": "Firm",
+   "monthly": false,
+   "card": null
+  },
+  {
+   "name": "Top 50 VC FoF",
+   "slug": "top-50-vc-fof",
+   "rows": 50,
+   "firm": "Firm",
+   "monthly": false,
+   "card": null
+  },
+  {
+   "name": "Top 25 Crossovers",
+   "slug": "top-25-crossovers",
+   "rows": 25,
+   "firm": "Firm",
+   "monthly": false,
+   "card": null
+  },
+  {
+   "name": "Changes",
+   "slug": "changes",
+   "rows": 34,
+   "firm": null,
+   "monthly": false,
+   "card": null
+  },
+  {
+   "name": "Method & Exclusions",
+   "slug": "method-exclusions",
+   "rows": 48,
+   "firm": null,
+   "monthly": false,
+   "card": null
+  }
+ ],
+ "firm_view": false,
+ "updated": null
+}

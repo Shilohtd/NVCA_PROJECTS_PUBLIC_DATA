@@ -1,0 +1,24 @@
+{
+ "title": "NVCA Member Monitor: Changes",
+ "subtitle": "One row per significant change at an NVCA member firm, by monthly run, plus each snapshot of the NVCA member list.",
+ "tabs": [
+  {
+   "name": "Changes",
+   "slug": "changes",
+   "rows": 31,
+   "firm": "Firm",
+   "monthly": false,
+   "card": null
+  },
+  {
+   "name": "Members 2026-11-30",
+   "slug": "members-2026-11-30",
+   "rows": 399,
+   "firm": "Firm",
+   "monthly": false,
+   "card": null
+  }
+ ],
+ "firm_view": false,
+ "updated": null
+}

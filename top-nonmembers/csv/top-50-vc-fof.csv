@@ -1,0 +1,51 @@
+Rank,Firm,City,State,VC FoF GAV ($B),All FoF GAV 2024 ($B),VC-labeled FoF GAV 2024 ($B),Total private fund GAV Nov 2026 ($B),Type,NVCA Member,Note
+1,Horsley Bridge Partners,San Francisco,CA,25.15,25.15,22.96,25.35,Dedicated,,
+2,"StepStone Group (VC, ex-Greenspring)",La Jolla,CA,17.46,87.17,17.46,123.28,Multi-strategy,Yes,
+3,Pinegrove Venture Partners (formerly SVB Capital),Menlo Park,CA,15.61,15.61,0.66,22.59,Dedicated,,FoF plus direct; most FoF funds labeled PE
+4,TrueBridge Capital Partners,Chapel Hill,NC,12.22,12.22,1.02,13.81,Dedicated,,
+5,Industry Ventures,San Francisco,CA,7.53,7.53,7.53,9.06,Dedicated,,"Primaries, secondaries and direct"
+6,Top Tier Capital Partners,San Francisco,CA,7.03,7.03,6.27,7.45,Dedicated,Yes,
+7,Commonfund (CF Private Equity),Wilton,CT,6.46,18.62,6.46,21.81,Multi-strategy,,
+8,Accolade Partners,Washington,DC,6.32,6.32,0.24,9.09,Dedicated,,VC and growth funds
+9,HarbourVest Partners,Boston,MA,6.22,108.84,6.22,201.42,Multi-strategy,,
+10,GCM Grosvenor,New York,NY,5.38,34.35,5.38,0,Multi-strategy,,
+11,HighVista,Boston,MA,5,11.25,5,13.49,Multi-strategy,,Two advisers combined
+12,Knightsbridge Advisers,Bartlesville,OK,4.83,4.83,2.46,5.78,Dedicated,,
+13,Next Legacy Partners,Palo Alto,CA,3.69,3.69,3.69,4.45,Dedicated,Yes,
+14,Fairview Capital Partners,West Hartford,CT,3.58,3.58,2.99,2.49,Dedicated,,Two advisers combined
+15,Adams Street Partners,Chicago,IL,3.55,43.78,3.55,60.61,Multi-strategy,Yes,
+16,Sapphire Partners (Sapphire Ventures),Austin,TX,3.47,3.47,3.47,8.25,Dedicated,Yes,FoF portion of Sapphire Ventures only
+17,Grove Street Advisors,Newton,MA,3.46,5.69,3.46,6.10,Multi-strategy,Yes,
+18,Goldman Sachs Asset Management,New York,NY,3.39,190.13,3.39,551.34,Multi-strategy,,Bank-affiliated
+19,Tiger Iron Capital,Andover,MA,2.93,2.93,2.90,4.17,Dedicated,,
+20,Cendana Capital,San Francisco,CA,2.33,,,2.33,Dedicated,,Funds not flagged FoF in ADV; figure is Nov 2026 total GAV
+21,Foundry Group (Foundry Next),Boulder,CO,2.23,2.23,2.23,3.50,Dedicated,Yes,FoF portion only
+22,50 South Capital (Northern Trust),Chicago,IL,2.19,20.22,2.19,26.65,Multi-strategy,,
+23,Northgate Capital,Danville,CA,1.98,1.98,1.23,1.83,Dedicated,,
+24,Hamilton Lane,Conshohocken,PA,1.87,82.42,1.87,138.36,Multi-strategy,,
+25,Schroders Capital (US),New York,NY,1.74,11.24,1.74,14.55,Multi-strategy,,Non-US parent
+26,Sagard Private Equity Solutions (formerly Performance Equity),Greenwich,CT,1.60,3.65,1.60,5.01,Multi-strategy,,
+27,Neuberger Berman Alternatives,Dallas,TX,1.55,38.83,1.55,80.45,Multi-strategy,,
+28,Franklin Park,Bala Cynwyd,PA,1.45,4.62,1.45,5.97,Multi-strategy,,
+29,Weathergage Capital,Austin,TX,1.42,1.42,1.42,1.36,Dedicated,,
+30,Moonrise Capital,Vero Beach,FL,1.06,1.06,1.06,1.13,Dedicated,,
+31,Cross Creek Advisors,Salt Lake City,UT,1.05,1.05,1.05,1.35,Dedicated,Yes,FoF portion only
+32,Spur Capital Partners,Bartlesville,OK,1.02,1.02,1.02,0,Dedicated,,
+33,H. Barton Asset Management,San Francisco,CA,0.91,0.91,0.91,1.48,Dedicated,,
+34,Venture Investment Associates (VIMCO),Peapack,NJ,0.74,0.74,0.70,0.64,Dedicated,,
+35,Invesco Private Capital,New York,NY,0.72,0.73,0.72,0.85,Multi-strategy,,
+36,Point Olema Capital Partners,San Francisco,CA,0.62,0.62,0.28,0.78,Dedicated,,
+37,Darwin Ventures,Sandpoint,ID,0.59,0.59,0.59,0.83,Dedicated,,
+38,Ahoy Capital,Palo Alto,CA,0.51,0.51,0.40,0.54,Dedicated,,
+39,Union Grove Venture Partners (UGVP),Summit,NJ,0.49,0.49,0.49,0.47,Dedicated,,
+40,1 Seed Partners,Chicago,IL,0.48,0.48,0.38,0.51,Dedicated,,
+41,Stable Asset Management,New York,NY,0.47,1.11,0.47,1.18,Multi-strategy,,
+42,North Sky Capital,Wayzata,MN,0.45,0.45,0.39,1.11,Dedicated,,Impact focus
+43,Next Play Capital,Redwood City,CA,0.42,0.42,0.42,0,Dedicated,,Last filing in data: Jun 2023
+44,The Rock Creek Group,Washington,DC,0.40,3.42,0.40,2.57,Multi-strategy,,
+45,VCFA Group,New York,NY,0.35,0.35,0.29,0.55,Dedicated,,Secondaries
+46,Renaissance Venture Capital,Ann Arbor,MI,0.33,0.33,0.33,0.29,Dedicated,Yes,Michigan
+47,Sun Mountain Capital,Santa Fe,NM,0.32,0.32,0.27,0.38,Dedicated,,
+48,Allocate,Menlo Park,CA,0.30,0.30,0.30,2.29,Dedicated,,
+49,Capital Dynamics (US),New York,NY,0.29,1.55,0.29,2.78,Multi-strategy,,Non-US parent
+50,Daiwa Capital Management Silicon Valley,Palo Alto,CA,0.28,0.28,0.28,0,Dedicated,,Japanese parent

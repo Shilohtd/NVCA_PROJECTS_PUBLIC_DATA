@@ -1,0 +1,77 @@
+{
+ "datasets": [
+  {
+   "out": "member-firm-files",
+   "title": "NVCA Member Monitor: Firm Files",
+   "subtitle": "Every item behind the monthly NVCA Member Monitor, one row per item, newest month first. Filter by firm or open a firm's full file.",
+   "artifact": "CQKCkiiKLe4iUK9ZrLppXN",
+   "cards_from": "/home/claude/work/6aafbadc-NVCA_Member_Monitor_Firm_Files.xlsx",
+   "firm_view": true,
+   "fragments": {"Firm view": "sht_2dcc5dysra.0", "Firms": "sht_trqtm5mtsd.0", "Funds": "sht_trqtm5mtsd.1", "Team": "sht_trqtm5mtsd.2", "News": "sht_trqtm5mtsd.3", "Lobbying": "sht_trqtm5mtsd.4", "Lobbyists 2026-11": "sht_trqtm5mtsd.5", "Assets": "sht_trqtm5mtsd.6", "Form D 2026-11": "sht_t66yjqj3ha.0", "ADV firms": "sht_j5yewh4g3y.0", "ADV funds": "sht_j5yewh4g3y.1", "ADV owners": "sht_j5yewh4g3y.2", "Public filings": "sht_j5yewh4g3y.3", "Lobbying issues 2026-11": "sht_hyxd3h3ppj.0", "Firm cards 2026-11": "sht_3n9wsg569r.0"},
+   "tabs": [
+    {"name": "Firms", "firm": "Firm", "card": "Firm"},
+    {"name": "News", "firm": "Firm", "monthly": true, "card": "News"},
+    {"name": "Team", "firm": "Firm", "monthly": true, "card": "Team changes"},
+    {"name": "Funds", "firm": "Firm", "monthly": true, "card": "Fund filings"},
+    {"name": "Form D 2026-11", "firm": "Firm", "card": "Form D detail"},
+    {"name": "Lobbying", "firm": "Firm", "monthly": true, "card": "Lobbying shops"},
+    {"name": "Lobbyists 2026-11", "firm": "Firm", "card": "Named lobbyists, latest reports"},
+    {"name": "Lobbying issues 2026-11", "firm": "Firm", "card": "Lobbying issues, latest reports"},
+    {"name": "Public filings", "firm": "Firm", "monthly": true, "card": "Public filings (13D/13G, Forms 3-5, 13F)"},
+    {"name": "Assets", "firm": "Firm", "monthly": true, "card": "Adviser assets"},
+    {"name": "ADV firms", "firm": "Firm", "monthly": true, "card": "ADV profile"},
+    {"name": "ADV funds", "firm": "Firm", "monthly": true, "card": "ADV funds"},
+    {"name": "ADV owners", "firm": "Firm", "monthly": true, "card": "ADV owners and control persons"}
+   ]
+  },
+  {
+   "out": "nonmember-firm-files",
+   "title": "NVCA Non-Member Monitor: Firm Files",
+   "subtitle": "Every item behind the monthly NVCA Non-Member Monitor (top US VC firms, VC funds of funds and crossovers outside NVCA), one row per item, newest month first.",
+   "artifact": "GpXdBG8KEsReRUchnCWxbb",
+   "cards_from": "/home/claude/work/0e9edd20-NVCA_Non-Member_Monitor_Firm_Files.xlsx",
+   "firm_view": true,
+   "fragments": {"Firm view": "sht_9z3ch7m3d4.0", "Firms": "sht_9z3ch7m3d4.1", "Funds": "sht_9z3ch7m3d4.2", "Team": "sht_9z3ch7m3d4.3", "News": "sht_9z3ch7m3d4.4", "Lobbying": "sht_9z3ch7m3d4.5", "Lobbyists 2026-11": "sht_9z3ch7m3d4.6", "Assets": "sht_9z3ch7m3d4.7", "Form D 2026-11": "sht_9z3ch7m3d4.8", "ADV firms": "sht_9z3ch7m3d4.9", "ADV funds": "sht_9z3ch7m3d4.10", "ADV owners": "sht_9z3ch7m3d4.11", "Public filings": "sht_9z3ch7m3d4.12", "Lobbying issues 2026-11": "sht_9z3ch7m3d4.13", "Firm cards 2026-11": "sht_cvdkb63d7w.0"},
+   "tabs": [
+    {"name": "Firms", "firm": "Firm", "card": "Firm"},
+    {"name": "News", "firm": "Firm", "monthly": true, "card": "News"},
+    {"name": "Team", "firm": "Firm", "monthly": true, "card": "Team changes"},
+    {"name": "Funds", "firm": "Firm", "monthly": true, "card": "Fund filings"},
+    {"name": "Form D 2026-11", "firm": "Firm", "card": "Form D detail"},
+    {"name": "Lobbying", "firm": "Firm", "monthly": true, "card": "Lobbying shops"},
+    {"name": "Lobbyists 2026-11", "firm": "Firm", "card": "Named lobbyists, latest reports"},
+    {"name": "Lobbying issues 2026-11", "firm": "Firm", "card": "Lobbying issues, latest reports"},
+    {"name": "Public filings", "firm": "Firm", "monthly": true, "card": "Public filings (13D/13G, Forms 3-5, 13F)"},
+    {"name": "Assets", "firm": "Firm", "monthly": true, "card": "Adviser assets"},
+    {"name": "ADV firms", "firm": "Firm", "monthly": true, "card": "ADV profile"},
+    {"name": "ADV funds", "firm": "Firm", "monthly": true, "card": "ADV funds"},
+    {"name": "ADV owners", "firm": "Firm", "monthly": true, "card": "ADV owners and control persons"}
+   ]
+  },
+  {
+   "out": "member-monitor",
+   "title": "NVCA Member Monitor: Changes",
+   "subtitle": "One row per significant change at an NVCA member firm, by monthly run, plus each snapshot of the NVCA member list.",
+   "artifact": "PHxjstRA7xiqLPfiw61dvy",
+   "fragments": {"Changes": "sht_bn49bmbjyp.0", "Members 2026-11-30": "sht_jfh4frtrmm.0"},
+   "tabs": [
+    {"name": "Changes", "firm": "Firm"},
+    {"name": "Members 2026-11-30", "firm": "Firm"}
+   ]
+  },
+  {
+   "out": "top-nonmembers",
+   "title": "Top US VC Firms Not in NVCA (Form ADV)",
+   "subtitle": "The top 100 US VC firms, top 50 VC funds of funds and top 25 crossover investors outside NVCA, ranked from public SEC Form ADV data, with monthly changes.",
+   "artifact": "2X9micpQhhyhabtHEhrofu",
+   "fragments": {"Top 100 Non-Members": "sht_cqmnqbv84d.0", "Top 50 VC FoF": "sht_f9aedfj8d9.0", "Top 25 Crossovers": "sht_f9aedfj8d9.1", "Changes": "sht_7923wpt7bc.0", "Method & Exclusions": "sht_xgna3ea5dy.1"},
+   "tabs": [
+    {"name": "Top 100 Non-Members", "firm": "Firm"},
+    {"name": "Top 50 VC FoF", "firm": "Firm"},
+    {"name": "Top 25 Crossovers", "firm": "Firm"},
+    {"name": "Changes"},
+    {"name": "Method & Exclusions"}
+   ]
+  }
+ ]
+}
